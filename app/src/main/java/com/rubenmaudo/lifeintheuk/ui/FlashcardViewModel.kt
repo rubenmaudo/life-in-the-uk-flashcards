@@ -176,6 +176,7 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
             val p = state.progressMap[q.id] ?: CardProgress()
             when (state.studyMode) {
                 StudyMode.ACTIVE -> p.isActive()
+                StudyMode.MASTERED -> p.mastered && !p.favorite
                 StudyMode.FAVORITES -> p.favorite
                 StudyMode.MISSED -> p.missedOnce && p.isActive()
                 StudyMode.ALL -> true

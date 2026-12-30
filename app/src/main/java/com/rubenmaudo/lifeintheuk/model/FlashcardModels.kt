@@ -43,6 +43,7 @@ data class ShuffledOption(
 
 enum class StudyMode(val label: String) {
     ACTIVE("Active Deck"),
+    MASTERED("Mastered"),
     FAVORITES("Favorites"),
     MISSED("Missed"),
     ALL("All Cards")
