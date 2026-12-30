@@ -6,6 +6,8 @@ import androidx.lifecycle.viewModelScope
 import com.rubenmaudo.lifeintheuk.data.FlashcardRepository
 import com.rubenmaudo.lifeintheuk.model.BankStatusFilter
 import com.rubenmaudo.lifeintheuk.model.CardProgress
+import com.rubenmaudo.lifeintheuk.model.ChapterStat
+import com.rubenmaudo.lifeintheuk.model.ExamHistoryEntry
 import com.rubenmaudo.lifeintheuk.model.MockExamState
 import com.rubenmaudo.lifeintheuk.model.Question
 import com.rubenmaudo.lifeintheuk.model.QuestionType
@@ -14,6 +16,7 @@ import com.rubenmaudo.lifeintheuk.model.ShuffledOption
 import com.rubenmaudo.lifeintheuk.model.StudyMode
 import com.rubenmaudo.lifeintheuk.model.ThemeMode
 import com.rubenmaudo.lifeintheuk.updater.GitHubUpdater
+import com.rubenmaudo.lifeintheuk.util.HapticHelper
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -46,7 +49,8 @@ data class FlashcardUiState(
     val updateStatusMessage: String? = null,
     val isCheckingUpdate: Boolean = false,
     val isDownloadingUpdate: Boolean = false,
-    val mockExam: MockExamState = MockExamState()
+    val mockExam: MockExamState = MockExamState(),
+    val examHistory: List<ExamHistoryEntry> = emptyList()
 ) {
     val totalCount: Int get() = allQuestions.size
     val masteredCount: Int
@@ -64,6 +68,27 @@ data class FlashcardUiState(
         }
     val masteredPercent: Int
         get() = if (totalCount == 0) 0 else ((masteredCount * 100f) / totalCount).toInt()
+
+    val chapterStats: List<ChapterStat>
+        get() {
+            val orderedChapters = listOf(
+                "Values & Principles",
+                "What is the UK?",
+                "UK History",
+                "Modern Society",
+                "Government & Law"
+            )
+            return orderedChapters.map { cat ->
+                val qs = allQuestions.filter { it.category == cat }
+                val mastered = qs.count { q ->
+                    val p = progressMap[q.id] ?: CardProgress()
+                    p.mastered && !p.favorite
+                }
+                val attempts = qs.sumOf { (progressMap[it.id] ?: CardProgress()).attempts }
+                val correct = qs.sumOf { (progressMap[it.id] ?: CardProgress()).correct }
+                ChapterStat(cat, qs.size, mastered, attempts, correct)
+            }
+        }
 }
 
 class FlashcardViewModel(application: Application) : AndroidViewModel(application) {
@@ -81,13 +106,15 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
         val target = repo.getMasteryTarget()
         val theme = repo.getThemeMode()
         val streak = repo.getDailyStreak()
+        val history = repo.loadExamHistory()
 
         _uiState.value = FlashcardUiState(
             allQuestions = questions,
             progressMap = progress,
             masteryTarget = target,
             themeMode = theme,
-            dailyStreak = streak
+            dailyStreak = streak,
+            examHistory = history
         )
         pickNextCard()
         checkForUpdateSilently()
@@ -221,6 +248,7 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
             } else if (nextSet.size < card.requiredSelections) {
                 nextSet.add(shuffledIndex)
             }
+            HapticHelper.tap(getApplication())
             _uiState.update { it.copy(selectedShuffledIndices = nextSet) }
         } else {
             _uiState.update { it.copy(selectedShuffledIndices = setOf(shuffledIndex)) }
@@ -238,6 +266,12 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
             .map { state.shuffledOptions[it].originalIndex }
             .toSet()
         val isCorrect = chosenOriginals == card.correctIndices
+
+        if (isCorrect) {
+            HapticHelper.success(getApplication())
+        } else {
+            HapticHelper.error(getApplication())
+        }
 
         val old = state.progressMap[card.id] ?: CardProgress()
         val updatedCardProgress = if (isCorrect) {
@@ -318,7 +352,8 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
                 progressMap = emptyMap(),
                 dailyStreak = 0,
                 sessionAnswered = 0,
-                sessionCorrect = 0
+                sessionCorrect = 0,
+                examHistory = emptyList()
             )
         }
         pickNextCard()
@@ -482,10 +517,22 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
         repo.saveProgress(updatedMap)
         val newDailyStreak = repo.recordStudyActivityToday()
 
+        val entry = ExamHistoryEntry(
+            score = exam.score,
+            total = exam.questions.size,
+            passed = exam.passed,
+            elapsedSeconds = exam.elapsedSeconds,
+            timestampMillis = System.currentTimeMillis()
+        )
+        val newHistory = listOf(entry) + state.examHistory
+        repo.saveExamHistory(newHistory)
+        if (exam.passed) HapticHelper.success(getApplication()) else HapticHelper.error(getApplication())
+
         _uiState.update {
             it.copy(
                 progressMap = updatedMap,
                 dailyStreak = newDailyStreak,
+                examHistory = newHistory,
                 mockExam = it.mockExam.copy(isRunning = false, isFinished = true)
             )
         }

@@ -133,11 +133,45 @@ class FlashcardRepository(private val context: Context) {
         return newStreak
     }
 
+    fun loadExamHistory(): List<com.rubenmaudo.lifeintheuk.model.ExamHistoryEntry> {
+        val raw = prefs.getString("exam_history_json", null) ?: return emptyList()
+        return try {
+            val arr = JSONArray(raw)
+            List(arr.length()) { i ->
+                val o = arr.getJSONObject(i)
+                com.rubenmaudo.lifeintheuk.model.ExamHistoryEntry(
+                    score = o.getInt("score"),
+                    total = o.getInt("total"),
+                    passed = o.getBoolean("passed"),
+                    elapsedSeconds = o.getInt("elapsed"),
+                    timestampMillis = o.getLong("ts")
+                )
+            }
+        } catch (_: Exception) {
+            emptyList()
+        }
+    }
+
+    fun saveExamHistory(history: List<com.rubenmaudo.lifeintheuk.model.ExamHistoryEntry>) {
+        val arr = JSONArray()
+        history.take(30).forEach { e ->
+            val o = JSONObject()
+            o.put("score", e.score)
+            o.put("total", e.total)
+            o.put("passed", e.passed)
+            o.put("elapsed", e.elapsedSeconds)
+            o.put("ts", e.timestampMillis)
+            arr.put(o)
+        }
+        prefs.edit().putString("exam_history_json", arr.toString()).apply()
+    }
+
     fun resetAllProgress() {
         prefs.edit()
             .remove("cards_json")
             .remove("daily_streak")
             .remove("last_study_date")
+            .remove("exam_history_json")
             .apply()
     }
 }

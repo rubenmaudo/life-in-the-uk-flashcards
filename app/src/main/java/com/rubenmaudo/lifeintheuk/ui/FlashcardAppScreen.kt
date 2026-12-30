@@ -8,6 +8,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -62,6 +63,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -69,6 +71,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -83,6 +88,7 @@ import com.rubenmaudo.lifeintheuk.model.Question
 import com.rubenmaudo.lifeintheuk.model.QuestionType
 import com.rubenmaudo.lifeintheuk.model.StudyMode
 import com.rubenmaudo.lifeintheuk.ui.theme.LocalAppColors
+import com.rubenmaudo.lifeintheuk.util.HapticHelper
 
 private val CATEGORIES = listOf(
     "All",
@@ -161,8 +167,14 @@ fun FlashcardAppScreen(viewModel: FlashcardViewModel) {
                 )
                 AppTab.EXAM -> ExamScreen(
                     state = state,
-                    viewModel = viewModel
+                    viewModel = viewModel,
+                    onPracticeChapter = { cat ->
+                        viewModel.setSelectedCategory(cat)
+                        viewModel.setStudyMode(StudyMode.ACTIVE)
+                        selectedTab = AppTab.STUDY
+                    }
                 )
+                AppTab.GUIDE -> CheatSheetScreen()
                 AppTab.BANK -> CardBankScreen(
                     state = state,
                     viewModel = viewModel
@@ -303,11 +315,12 @@ private fun AppTopBar(
                         val label = when (tab) {
                             AppTab.STUDY -> "Study"
                             AppTab.EXAM -> if (state.mockExam.isRunning) {
-                                "Exam (${formatTime(state.mockExam.remainingSeconds)})"
+                                formatTime(state.mockExam.remainingSeconds)
                             } else {
-                                "Mock Exam"
+                                "Exam"
                             }
-                            AppTab.BANK -> "Bank (${state.totalCount})"
+                            AppTab.GUIDE -> "Guide"
+                            AppTab.BANK -> "Bank"
                         }
                         Box(
                             modifier = Modifier
@@ -507,13 +520,15 @@ private fun StudyScreen(
 @Composable
 private fun ExamScreen(
     state: FlashcardUiState,
-    viewModel: FlashcardViewModel
+    viewModel: FlashcardViewModel,
+    onPracticeChapter: (String) -> Unit
 ) {
     val exam = state.mockExam
     when {
         !exam.isRunning && !exam.isFinished -> ExamIntroScreen(
-            totalBankSize = state.totalCount,
-            onStartExam = { viewModel.startMockExam() }
+            state = state,
+            onStartExam = { viewModel.startMockExam() },
+            onPracticeChapter = onPracticeChapter
         )
         exam.isRunning -> ExamActiveScreen(
             exam = exam,
@@ -530,8 +545,9 @@ private fun ExamScreen(
 
 @Composable
 private fun ExamIntroScreen(
-    totalBankSize: Int,
-    onStartExam: () -> Unit
+    state: FlashcardUiState,
+    onStartExam: () -> Unit,
+    onPracticeChapter: (String) -> Unit
 ) {
     val colors = LocalAppColors.current
     Column(
@@ -539,7 +555,7 @@ private fun ExamIntroScreen(
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
             .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
+        verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         Surface(
             shape = RoundedCornerShape(22.dp),
@@ -548,13 +564,13 @@ private fun ExamIntroScreen(
             modifier = Modifier.fillMaxWidth()
         ) {
             Column(
-                modifier = Modifier.padding(22.dp),
-                verticalArrangement = Arrangement.spacedBy(14.dp),
+                modifier = Modifier.padding(20.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Box(
                     modifier = Modifier
-                        .size(56.dp)
+                        .size(52.dp)
                         .clip(CircleShape)
                         .background(colors.primaryAccent.copy(alpha = 0.14f)),
                     contentAlignment = Alignment.Center
@@ -563,24 +579,23 @@ private fun ExamIntroScreen(
                         Icons.Filled.Quiz,
                         contentDescription = null,
                         tint = colors.primaryAccent,
-                        modifier = Modifier.size(30.dp)
+                        modifier = Modifier.size(28.dp)
                     )
                 }
 
                 Text(
                     text = "Official Format Mock Exam",
-                    fontSize = 20.sp,
+                    fontSize = 19.sp,
                     fontWeight = FontWeight.ExtraBold,
                     color = colors.textPrimary,
                     textAlign = TextAlign.Center
                 )
 
                 Text(
-                    text = "Simulates the real Life in the UK Citizenship Test by drawing 24 random questions from your $totalBankSize-question bank.",
+                    text = "24 random questions drawn from your ${state.totalCount}-question bank.",
                     fontSize = 13.sp,
                     color = colors.textSecondary,
-                    textAlign = TextAlign.Center,
-                    lineHeight = 19.sp
+                    textAlign = TextAlign.Center
                 )
 
                 Row(
@@ -599,7 +614,7 @@ private fun ExamIntroScreen(
                         containerColor = colors.primaryAccent,
                         contentColor = colors.onPrimaryAccent
                     ),
-                    contentPadding = PaddingValues(vertical = 14.dp),
+                    contentPadding = PaddingValues(vertical = 13.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
@@ -610,6 +625,15 @@ private fun ExamIntroScreen(
                 }
             }
         }
+
+        ChapterStatsCard(
+            stats = state.chapterStats,
+            onPracticeChapter = onPracticeChapter
+        )
+
+        ExamHistoryCard(history = state.examHistory)
+
+        Spacer(modifier = Modifier.height(8.dp))
     }
 }
 
@@ -1081,8 +1105,10 @@ private fun FlashcardContent(
     onToggleMemorized: () -> Unit
 ) {
     val colors = LocalAppColors.current
+    val context = LocalContext.current
     val isMulti = card.type == QuestionType.MULTIPLE
     val isBinary = card.type == QuestionType.TRUE_FALSE || card.type == QuestionType.YES_NO
+    var dragOffsetX by remember(card.id) { mutableFloatStateOf(0f) }
 
     val typeLabel = when (card.type) {
         QuestionType.SINGLE -> "Single Choice"
@@ -1097,7 +1123,28 @@ private fun FlashcardContent(
             color = colors.cardSurface,
             border = BorderStroke(1.dp, colors.cardBorder),
             shadowElevation = if (colors.isDark) 0.dp else 3.dp,
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier
+                .fillMaxWidth()
+                .graphicsLayer {
+                    translationX = dragOffsetX
+                    rotationZ = (dragOffsetX / 42f).coerceIn(-8f, 8f)
+                    alpha = (1f - (kotlin.math.abs(dragOffsetX) / 650f)).coerceIn(0.6f, 1f)
+                }
+                .pointerInput(card.id) {
+                    detectHorizontalDragGestures(
+                        onDragEnd = {
+                            if (dragOffsetX < -140f) {
+                                HapticHelper.swipe(context)
+                                onNextCard()
+                            }
+                            dragOffsetX = 0f
+                        },
+                        onDragCancel = { dragOffsetX = 0f },
+                        onHorizontalDrag = { _, dragAmount ->
+                            dragOffsetX = (dragOffsetX + dragAmount).coerceIn(-260f, 60f)
+                        }
+                    )
+                }
         ) {
             Column(
                 modifier = Modifier.padding(18.dp),

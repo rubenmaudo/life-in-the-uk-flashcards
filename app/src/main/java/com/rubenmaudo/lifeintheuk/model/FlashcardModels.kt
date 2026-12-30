@@ -76,7 +76,27 @@ data class ReleaseUpdate(
 enum class AppTab(val label: String) {
     STUDY("Study"),
     EXAM("Exam"),
+    GUIDE("Guide"),
     BANK("Bank")
+}
+
+data class ExamHistoryEntry(
+    val score: Int,
+    val total: Int,
+    val passed: Boolean,
+    val elapsedSeconds: Int,
+    val timestampMillis: Long
+)
+
+data class ChapterStat(
+    val category: String,
+    val total: Int,
+    val mastered: Int,
+    val attempts: Int,
+    val correct: Int
+) {
+    val masteredPercent: Int get() = if (total == 0) 0 else ((mastered * 100f) / total).toInt()
+    val accuracyPercent: Int? get() = if (attempts == 0) null else ((correct * 100f) / attempts).toInt()
 }
 
 data class MockExamState(
