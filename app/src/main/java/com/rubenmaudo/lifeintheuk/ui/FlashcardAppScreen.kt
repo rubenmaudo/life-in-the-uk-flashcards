@@ -184,11 +184,17 @@ fun FlashcardAppScreen(viewModel: FlashcardViewModel) {
     }
 
     if (showSettingsDialog) {
+        val activityContext = LocalContext.current
         SettingsAndUpdateDialog(
             state = state,
             onDismiss = { showSettingsDialog = false },
             onCheckUpdate = { viewModel.checkForUpdateManually() },
-            onInstallUpdate = { viewModel.downloadAndInstallUpdate() },
+            onInstallUpdate = { viewModel.downloadAndInstallUpdate(activityContext) },
+            onOpenInBrowser = {
+                state.availableUpdate?.downloadUrl?.let { url ->
+                    com.rubenmaudo.lifeintheuk.updater.GitHubUpdater.openDownloadInBrowser(activityContext, url)
+                }
+            },
             onResetProgress = {
                 viewModel.resetAllProgress()
                 showSettingsDialog = false
@@ -1749,6 +1755,7 @@ private fun SettingsAndUpdateDialog(
     onDismiss: () -> Unit,
     onCheckUpdate: () -> Unit,
     onInstallUpdate: () -> Unit,
+    onOpenInBrowser: () -> Unit,
     onResetProgress: () -> Unit
 ) {
     val colors = LocalAppColors.current
@@ -1791,6 +1798,12 @@ private fun SettingsAndUpdateDialog(
                                     Spacer(modifier = Modifier.width(8.dp))
                                 }
                                 Text(if (state.isDownloadingUpdate) "Downloading..." else "Download & Install APK")
+                            }
+                            TextButton(
+                                onClick = onOpenInBrowser,
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Text("Or download in Browser", fontSize = 12.sp)
                             }
                         }
                     }

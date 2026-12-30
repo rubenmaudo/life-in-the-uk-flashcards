@@ -386,11 +386,19 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
         }
     }
 
-    fun downloadAndInstallUpdate() {
+    fun downloadAndInstallUpdate(activityContext: android.content.Context) {
         val update = _uiState.value.availableUpdate ?: return
         viewModelScope.launch {
-            _uiState.update { it.copy(isDownloadingUpdate = true, updateStatusMessage = "Downloading APK...") }
-            val msg = GitHubUpdater.downloadAndInstallApk(getApplication(), update.downloadUrl)
+            _uiState.update { it.copy(isDownloadingUpdate = true, updateStatusMessage = "Downloading APK (0%)...") }
+            val msg = GitHubUpdater.downloadAndInstallApk(
+                context = activityContext,
+                downloadUrl = update.downloadUrl,
+                onProgress = { pct ->
+                    if (pct != null) {
+                        _uiState.update { it.copy(updateStatusMessage = "Downloading APK ($pct%)...") }
+                    }
+                }
+            )
             _uiState.update {
                 it.copy(
                     isDownloadingUpdate = false,

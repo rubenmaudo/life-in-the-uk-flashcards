@@ -1,5 +1,6 @@
 package com.rubenmaudo.lifeintheuk.updater
 
+import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -23,8 +24,8 @@ object GitHubUpdater {
             requestMethod = "GET"
             setRequestProperty("Accept", "application/vnd.github+json")
             setRequestProperty("User-Agent", "LifeInTheUK-Android/${BuildConfig.VERSION_NAME}")
-            connectTimeout = 10_000
-            readTimeout = 10_000
+            connectTimeout = 15_000
+            readTimeout = 15_000
         }
         try {
             if (conn.responseCode != 200) return@withContext null
@@ -61,58 +62,130 @@ object GitHubUpdater {
         }
     }
 
-    suspend fun downloadAndInstallApk(context: Context, downloadUrl: String): String =
-        withContext(Dispatchers.IO) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
-                !context.packageManager.canRequestPackageInstalls()
-            ) {
-                withContext(Dispatchers.Main) {
-                    val settingsIntent = Intent(
-                        Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                        Uri.parse("package:${context.packageName}")
-                    ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                    context.startActivity(settingsIntent)
+    suspend fun downloadAndInstallApk(
+        context: Context,
+        downloadUrl: String,
+        onProgress: (Int?) -> Unit = {}
+    ): String = withContext(Dispatchers.IO) {
+        // 1. Ensure Android 8+ "Install unknown apps" permission is granted
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+            !context.packageManager.canRequestPackageInstalls()
+        ) {
+            withContext(Dispatchers.Main) {
+                val settingsIntent = Intent(
+                    Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                    Uri.parse("package:${context.packageName}")
+                ).apply {
+                    if (context !is Activity) addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 }
-                return@withContext "Please enable 'Install unknown apps' for Life in the UK, then tap Install again."
+                context.startActivity(settingsIntent)
             }
+            return@withContext "Enable 'Allow from this source' in Settings, then return and tap Download & Install again."
+        }
 
-            val updatesDir = File(context.cacheDir, "updates").apply { mkdirs() }
-            val apkFile = File(updatesDir, "life-in-the-uk-update.apk")
+        // 2. Download APK while manually following cross-host GitHub redirects (301/302/303/307/308)
+        val updatesDir = File(context.cacheDir, "updates").apply { mkdirs() }
+        val apkFile = File(updatesDir, "life-in-the-uk-update.apk")
+        if (apkFile.exists()) apkFile.delete()
 
-            val conn = (URL(downloadUrl).openConnection() as HttpURLConnection).apply {
-                instanceFollowRedirects = true
-                connectTimeout = 15_000
-                readTimeout = 30_000
-                setRequestProperty("User-Agent", "LifeInTheUK-Android/${BuildConfig.VERSION_NAME}")
-            }
-            try {
-                if (conn.responseCode !in 200..299) return@withContext "Download failed (HTTP ${conn.responseCode})."
+        var currentUrl = downloadUrl
+        var redirects = 0
+        var conn: HttpURLConnection? = null
+
+        try {
+            while (true) {
+                conn = (URL(currentUrl).openConnection() as HttpURLConnection).apply {
+                    instanceFollowRedirects = false
+                    requestMethod = "GET"
+                    connectTimeout = 20_000
+                    readTimeout = 120_000
+                    setRequestProperty("User-Agent", "LifeInTheUK-Android/${BuildConfig.VERSION_NAME}")
+                    setRequestProperty("Accept", "application/octet-stream, application/vnd.android.package-archive, */*")
+                }
+                val code = conn.responseCode
+                if (code in listOf(301, 302, 303, 307, 308)) {
+                    val location = conn.getHeaderField("Location")
+                        ?: return@withContext "Redirect missing Location header (HTTP $code)."
+                    conn.disconnect()
+                    redirects++
+                    if (redirects > 6) return@withContext "Too many redirects while downloading APK."
+                    currentUrl = URL(URL(currentUrl), location).toString()
+                    continue
+                }
+                if (code !in 200..299) {
+                    return@withContext "Download failed (HTTP $code)."
+                }
+
+                val totalBytes = conn.contentLengthLong
                 conn.inputStream.use { input ->
                     apkFile.outputStream().use { output ->
-                        input.copyTo(output)
+                        val buffer = ByteArray(16 * 1024)
+                        var downloaded = 0L
+                        var lastPct = -1
+                        while (true) {
+                            val read = input.read(buffer)
+                            if (read == -1) break
+                            output.write(buffer, 0, read)
+                            downloaded += read
+                            if (totalBytes > 0) {
+                                val pct = ((downloaded * 100L) / totalBytes).toInt().coerceIn(0, 100)
+                                if (pct != lastPct) {
+                                    lastPct = pct
+                                    onProgress(pct)
+                                }
+                            }
+                        }
                     }
                 }
-            } catch (_: Exception) {
-                return@withContext "Download failed. Check your connection and try again."
-            } finally {
-                conn.disconnect()
+                break
             }
+        } catch (e: Exception) {
+            return@withContext "Download error: ${e.localizedMessage ?: e.javaClass.simpleName}"
+        } finally {
+            conn?.disconnect()
+        }
 
+        // 3. Sanity-check downloaded file is a valid APK/ZIP archive
+        if (!apkFile.exists() || apkFile.length() < 100_000L) {
+            return@withContext "Downloaded file is incomplete (${apkFile.length()} bytes). Try again."
+        }
+        val header = ByteArray(2)
+        apkFile.inputStream().use { it.read(header) }
+        if (header[0] != 'P'.code.toByte() || header[1] != 'K'.code.toByte()) {
+            return@withContext "Downloaded file is not a valid APK. Try opening in browser."
+        }
+
+        // 4. Launch Android Package Installer from the foreground Activity context
+        return@withContext try {
             withContext(Dispatchers.Main) {
                 val uri = FileProvider.getUriForFile(
                     context,
                     "${context.packageName}.fileprovider",
                     apkFile
                 )
-                val intent = Intent(Intent.ACTION_VIEW).apply {
+                val installIntent = Intent(Intent.ACTION_VIEW).apply {
                     setDataAndType(uri, "application/vnd.android.package-archive")
-                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                    if (context !is Activity) {
+                        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    }
                 }
-                context.startActivity(intent)
+                context.startActivity(installIntent)
             }
             "Opening Android installer..."
+        } catch (e: Exception) {
+            "Could not launch installer: ${e.localizedMessage ?: e.javaClass.simpleName}"
         }
+    }
+
+    fun openDownloadInBrowser(context: Context, url: String) {
+        try {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+                if (context !is Activity) addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            context.startActivity(intent)
+        } catch (_: Exception) {}
+    }
 
     private fun isNewerVersion(remote: String, current: String): Boolean {
         val rParts = remote.split(".").map { it.filter(Char::isDigit).toIntOrNull() ?: 0 }
