@@ -617,7 +617,7 @@ private fun FlashcardDeckStage(
         modifier = Modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        // Card Stack Container — NO clip so the card's elevation shadow stays 100% intact while sliding!
+        // Card Stack Container — generous inner bleed room so elevation shadow is NEVER clipped during drag or tilt
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -626,26 +626,25 @@ private fun FlashcardDeckStage(
             // Subtle next-card peek underneath (rises magnetically as the top card slides away)
             Surface(
                 shape = RoundedCornerShape(22.dp),
-                color = colors.cardSurface.copy(alpha = 0.7f),
+                color = colors.cardSurface.copy(alpha = 0.75f),
                 border = BorderStroke(1.dp, colors.cardBorder.copy(alpha = 0.65f)),
                 modifier = Modifier
                     .matchParentSize()
-                    .padding(horizontal = 16.dp, vertical = 6.dp)
+                    .padding(horizontal = 18.dp, vertical = 14.dp)
                     .graphicsLayer {
                         clip = false
                         val s = 0.94f + (0.06f * dragProgress)
                         scaleX = s
                         scaleY = s
-                        translationY = 26f * (1f - dragProgress)
+                        translationY = 22f * (1f - dragProgress)
                         alpha = 0.45f + (0.55f * dragProgress)
                     }
             ) {}
 
-            // Active Interactive Card
+            // Active Interactive Card — padding is INSIDE the graphicsLayer so shadow bleed is never clipped!
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 6.dp)
                     .graphicsLayer {
                         clip = false
                         translationX = offsetX.value
@@ -653,7 +652,14 @@ private fun FlashcardDeckStage(
                         scaleX = enterScale.value
                         scaleY = enterScale.value
                         rotationZ = (offsetX.value / 48f).coerceIn(-12f, 4f)
-                        alpha = (enterAlpha.value * (1f - (abs(offsetX.value) / 1450f))).coerceIn(0f, 1f)
+                        // Keep alpha = 1f during interactive drag so Android doesn't allocate a clipped offscreen layer;
+                        // only fade once the card is flying past 420px off-screen.
+                        val exitFade = if (abs(offsetX.value) <= 420f) {
+                            1f
+                        } else {
+                            (1f - ((abs(offsetX.value) - 420f) / 800f)).coerceIn(0f, 1f)
+                        }
+                        alpha = (enterAlpha.value * exitFade).coerceIn(0f, 1f)
                     }
                     .pointerInput(card.id) {
                         detectHorizontalDragGestures(
@@ -697,12 +703,13 @@ private fun FlashcardDeckStage(
                             }
                         )
                     }
+                    .padding(horizontal = 18.dp, vertical = 14.dp)
             ) {
                 Surface(
                     shape = RoundedCornerShape(22.dp),
                     color = colors.cardSurface,
                     border = BorderStroke(1.dp, colors.cardBorder),
-                    shadowElevation = if (colors.isDark) 4.dp else 6.dp,
+                    shadowElevation = if (colors.isDark) 6.dp else 8.dp,
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Column(
