@@ -1,0 +1,6361 @@
+[
+  {
+    "id": "q001",
+    "question": "What are TWO responsibilities that you will have as a British citizen or permanent resident of the UK?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "To look after the area in which you live and the environment",
+      "To look after yourself and your family",
+      "To stay in the UK forever",
+      "To promote work in your local community"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "If you wish to be a permanent resident or citizen of the UK, you should look after yourself and your family, look after the area in which you live and the environment, respect and obey the law, respect the rights of others, and treat others with fairness.",
+    "category": "Values & Principles",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q002",
+    "question": "Where is Big Ben located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Buckingham Palace",
+      "The Tower of London",
+      "Trafalgar Square",
+      "The Houses of Parliament"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Big Ben is the nickname for the great bell of the clock at the Houses of Parliament in London.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q003",
+    "question": "When were men and women given the right to vote at the age of 21?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1918",
+      "1903",
+      "1928",
+      "1923"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In 1928, women were given the right to vote at the age of 21, the same as men.",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q004",
+    "question": "Where is the UK geographically located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "South west of Europe",
+      "North east of Europe",
+      "North west of Europe",
+      "South east of Europe"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The UK is located in the north west of Europe.",
+    "category": "What is the UK?",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q005",
+    "question": "Who is the patron saint of Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "St David",
+      "St Patrick",
+      "St George",
+      "St Andrew"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The patron saint of Scotland is St Andrew.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q006",
+    "question": "Which TWO houses fought in the Wars of the Roses?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The House of Chester",
+      "The House of York",
+      "The House of Lancaster",
+      "The House of Newcastle"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "The Wars of the Roses were fought between the supporters of two families: the House of Lancaster (red rose) and the House of York (white rose).",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q007",
+    "question": "The Bill of Rights of 1689 confirmed the right to vote for all adult men.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The Bill of Rights (1689) confirmed the rights of Parliament and the limits of the king's power.",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q008",
+    "question": "What is the Cenotaph?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A flower",
+      "A Christian church",
+      "A war memorial",
+      "A theatre"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Cenotaph is a war memorial in Whitehall, London, and the site of the annual Remembrance Day service.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q009",
+    "question": "Who was the first female Prime Minister of the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Mary Stuart",
+      "Theresa May",
+      "Margaret Thatcher",
+      "Florence Nightingale"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Margaret Thatcher was the first woman Prime Minister of the UK (1979–1990).",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q010",
+    "question": "Who chairs the debates in the House of Commons?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A bishop",
+      "The Prime Minister",
+      "The Speaker",
+      "The Archbishop of Canterbury"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Debates in the House of Commons are chaired by the Speaker.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q011",
+    "question": "Who was the captain of the English football team that won the World Cup in 1966?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Roger Bannister",
+      "Sir Jackie Stewart",
+      "Sir Ian Botham",
+      "Bobby Moore"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Bobby Moore captained the English football team that won the World Cup in 1966.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q012",
+    "question": "When did the English defeat the Spanish Armada?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1466",
+      "1066",
+      "1254",
+      "1588"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "In 1588 the English defeated the Spanish Armada during the reign of Elizabeth I.",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q013",
+    "question": "Anyone can make a complaint about the police by writing to the Chief Constable of the police force involved.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Anyone can complain about the police by going to a police station and writing to the Chief Constable of the police force involved, or to an independent body.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q014",
+    "question": "What is the minimum age required to serve on a jury?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "16",
+      "18",
+      "21",
+      "25"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Anyone who is on the electoral register and is aged 18 to 70 (up to 75 in England and Wales) can be asked to serve on a jury.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q015",
+    "question": "How is a jury selected?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "From the NHS registration system",
+      "Randomly from the electoral register",
+      "Alphabetically from the telephone directory",
+      "From a postcode selection"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "People on the electoral register are randomly selected to serve on a jury.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q016",
+    "question": "What is a bank holiday?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A public holiday when banks are open all day",
+      "A public holiday for people working in banks",
+      "An additional day off that every worker in the UK is entitled to",
+      "A public holiday when banks and many other businesses are closed for the day"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "There are public holidays each year called bank holidays, when banks and many other businesses are closed for the day.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q017",
+    "question": "What will you be given to vote before a general election takes place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A ballot slip",
+      "A poll card",
+      "A voting slip",
+      "A poll tax relief"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Before the election you will be sent a poll card telling you where your polling station is and when the election will take place.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q018",
+    "question": "Which of the following statements is correct?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Solicitors' charges are usually based on how much time they spend on a case",
+      "Solicitors' charges are usually based on the nature of a case and its importance"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Solicitors' charges are usually based on how much time they spend on a case.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q019",
+    "question": "By law, which TWO types of media have to give a balanced coverage of all political parties and equal time to rival viewpoints before an election?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Television",
+      "Internet",
+      "Newspapers",
+      "Radio"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "By law, radio and television coverage of the political parties must be balanced and equal time has to be given to rival viewpoints.",
+    "category": "Government & Law",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q020",
+    "question": "Which of the following territories is a Crown dependency but is NOT part of the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Northern Ireland",
+      "Wales",
+      "The Channel Islands",
+      "Scotland"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Channel Islands and the Isle of Man are Crown dependencies linked to the UK, but not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q021",
+    "question": "What did Sir Frank Whittle invent in the 1930s?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Radar",
+      "Hovercraft",
+      "Jet engine",
+      "Ballpoint pen"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The jet engine was developed in Britain in the 1930s by Sir Frank Whittle.",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q022",
+    "question": "Who wrote 'The Daffodils'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "William Blake",
+      "Robert Browning",
+      "Lord Byron",
+      "William Wordsworth"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The British poet William Wordsworth wrote 'The Daffodils'.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q023",
+    "question": "Who was given the title of Lord Protector?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Charles I",
+      "Charles II",
+      "Winston Churchill",
+      "Oliver Cromwell"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Oliver Cromwell was given the title of Lord Protector and ruled until his death in 1658.",
+    "category": "UK History",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q024",
+    "question": "What are the 40 days before Easter called?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Diwali",
+      "Lent",
+      "Hanukkah",
+      "Vaisakhi"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The 40 days before Easter are known as Lent.",
+    "category": "Modern Society",
+    "source": "Exam 1"
+  },
+  {
+    "id": "q025",
+    "question": "What is the Home Secretary responsible for?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Health",
+      "Defence",
+      "Education",
+      "Policing"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Home Secretary is responsible for crime, policing and immigration.",
+    "category": "Government & Law",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q026",
+    "question": "St Helena is a British overseas territory and it is part of the United Kingdom.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. British overseas territories, such as St Helena and the Falkland Islands, are linked to the UK but are not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q027",
+    "question": "Several Church of England bishops sit in the House of Lords.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Senior bishops of the Church of England sit in the House of Lords.",
+    "category": "Government & Law",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q028",
+    "question": "When walking your dog in a public place, you must ensure:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "That your dog does not play with other dogs",
+      "That your dog wears a collar showing the name and address of the owner",
+      "That your dog wears a high visibility jacket",
+      "That your dog does not bark"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "All dogs in public places must wear a collar showing the name and address of the owner.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q029",
+    "question": "Women over the age of 30 were given the right to vote as a result of their contribution towards the war effort. Which war was that?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Second World War",
+      "The Crimean War",
+      "The First World War",
+      "The Civil War"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In 1918, women over 30 were given voting rights and the right to stand for Parliament, partly in recognition of their contribution during the First World War.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q030",
+    "question": "When did Ireland become a republic?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1925",
+      "1939",
+      "1949",
+      "1927"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Ireland became a republic in 1949.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q031",
+    "question": "Where did the first farmers in Britain come from?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "South-west Europe",
+      "South-east Europe",
+      "North-east America",
+      "North-west Asia"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The first farmers arrived in Britain 6,000 years ago; their ancestors probably came from south-east Europe.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q032",
+    "question": "Who was an important contributor to the 'pop art' movement of the 1960s?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "David Hockney",
+      "Lucian Freud",
+      "John Petts",
+      "Henry Moore"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "David Hockney was an important contributor to the 'pop art' movement of the 1960s.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q033",
+    "question": "Who became Prime Minister and was an inspirational leader to the British people during WWII?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Winston Churchill",
+      "Clement Attlee",
+      "Margaret Thatcher",
+      "Sir Robert Walpole"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Winston Churchill became Prime Minister in 1940 and led Britain during the Second World War.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q034",
+    "question": "Who led the first Roman invasion of Britain in 55 BC?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Emperor Hadrian",
+      "Julius Caesar",
+      "Canute",
+      "William, the Duke of Normandy"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Julius Caesar led a Roman invasion of Britain in 55 BC (which was unsuccessful). In AD 43 Emperor Claudius led the successful Roman invasion.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q035",
+    "question": "Under which king did the Anglo-Saxon kingdoms in England unite to defeat the Vikings?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "William of Orange",
+      "King Alfred the Great",
+      "Henry VIII",
+      "Robert the Bruce"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Anglo-Saxon kingdoms in England united under King Alfred the Great, who defeated the Vikings.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q036",
+    "question": "When was the Magna Carta created?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1514",
+      "1215",
+      "1415",
+      "1314"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Magna Carta was created in 1215.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q037",
+    "question": "Northern Ireland has its own banknotes, which are valid everywhere in the UK.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Scotland and Northern Ireland have their own banknotes which are valid everywhere in the UK (though shops and businesses do not have to accept them).",
+    "category": "What is the UK?",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q038",
+    "question": "Which of the following plays was written by William Shakespeare?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Pride and Prejudice",
+      "A Midsummer Night's Dream",
+      "Sense and Sensibility",
+      "Great Expectations"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "William Shakespeare's famous plays include A Midsummer Night's Dream, Hamlet, Macbeth, and Romeo and Juliet.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q039",
+    "question": "How many members does a jury have in England, Wales and Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "9",
+      "12",
+      "15",
+      "20"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In England, Wales and Northern Ireland a jury has 12 members (in Scotland a jury has 15 members).",
+    "category": "Government & Law",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q040",
+    "question": "Which TWO of the following religious communities celebrate Diwali?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Buddhists",
+      "Hindus",
+      "Jews",
+      "Sikhs"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "Diwali (the Festival of Lights) is celebrated by Hindus and Sikhs.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q041",
+    "question": "What is Good Friday?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The day when Jesus Christ rose from the dead",
+      "The day when Jesus Christ was born",
+      "The day when Jesus Christ died",
+      "The day when Jesus Christ became 30 years old"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Good Friday marks the death of Jesus Christ during Easter.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q042",
+    "question": "St Patrick's Day is a public holiday in Northern Ireland.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Only Scotland (St Andrew's Day) and Northern Ireland (St Patrick's Day) have their patron saint's day as an official holiday.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q043",
+    "question": "Which was the last successful foreign invasion of England that took place in 1066?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Viking invasion",
+      "The Anglo-Saxon Conquest",
+      "The Roman invasion",
+      "The Norman Conquest"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Norman Conquest in 1066 was the last successful foreign invasion of England.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q044",
+    "question": "Where are the Crown Jewels kept?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "At the House of Commons",
+      "At the Tower of London",
+      "At Buckingham Palace",
+      "At Windsor Castle"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Crown Jewels are kept at the Tower of London.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q045",
+    "question": "Which sport can be traced back to the 15th century in Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Golf",
+      "Tennis",
+      "Football",
+      "Rugby"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The modern game of golf can be traced back to 15th-century Scotland.",
+    "category": "Modern Society",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q046",
+    "question": "Who was the first person in England to print books using a printing press?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "William Shakespeare",
+      "John Barbour",
+      "Geoffrey Chaucer",
+      "William Caxton"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "William Caxton was the first person in England to print books using a printing press.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q047",
+    "question": "Which court deals with minor criminal cases in England, Wales and Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "High Court",
+      "Justice of the Peace Court",
+      "Magistrates' Court",
+      "Crown Court"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In England, Wales and Northern Ireland, most minor criminal cases are dealt with in a Magistrates' Court. In Scotland, they go to a Justice of the Peace Court.",
+    "category": "Government & Law",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q048",
+    "question": "What did the Scottish inventor John Logie Baird develop?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Television",
+      "Radar",
+      "Personal computer",
+      "Radio"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The television was developed by Scotsman John Logie Baird in the 1920s.",
+    "category": "UK History",
+    "source": "Exam 2"
+  },
+  {
+    "id": "q049",
+    "question": "Which of the following is a fundamental principle of British life?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Communism",
+      "Intolerance",
+      "Individual liberty",
+      "Inequity"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The fundamental principles of British life are democracy, the rule of law, individual liberty, tolerance of those with different faiths and beliefs, and participation in community life.",
+    "category": "Values & Principles",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q050",
+    "question": "Wales has its own established church.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. There is no established Church in Wales or Northern Ireland.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q051",
+    "question": "What is New Year's Eve called in Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Vaisakhi",
+      "Hanukkah",
+      "Diwali",
+      "Hogmanay"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "In Scotland, 31 December (New Year's Eve) is called Hogmanay.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q052",
+    "question": "Why did Henry VIII establish the Church of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Because the Pope didn't let him divorce his first wife, Catherine of Aragon",
+      "Because the Pope didn't let him marry Catherine Howard",
+      "Because the Pope wanted England to be a Catholic country",
+      "Because the Pope didn't let him divorce his wife, Anne of Cleves"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "To divorce his first wife, Catherine of Aragon, Henry VIII needed the approval of the Pope. When the Pope refused, Henry established the Church of England.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q053",
+    "question": "What is the name of the long war that English kings fought with France in the Middle Ages?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Crimean War",
+      "The First World War",
+      "The Hundred Years War",
+      "The Boer War"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "English kings fought a long war with France called the Hundred Years War (which actually lasted 116 years).",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q054",
+    "question": "Who was supported by clansmen from the Scottish Highlands and raised an army in 1745?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Bonnie Prince Charlie",
+      "Robert Burns",
+      "Oliver Cromwell",
+      "Kenneth MacAlpin"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "In 1745, Charles Edward Stuart (Bonnie Prince Charlie), grandson of James II, landed in Scotland and raised an army supported by Highland clansmen.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q055",
+    "question": "If you think someone is trying to persuade you to join an extremist or terrorist activity, who should you contact?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Home Office",
+      "Your local police force",
+      "Your local MP",
+      "Your family"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you think someone is trying to persuade you to join an extremist or terrorist cause, you should notify your local police force.",
+    "category": "Government & Law",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q056",
+    "question": "It is compulsory for 16 and 17-year-olds to join the National Citizen Service programme.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The National Citizen Service programme for 16- and 17-year-olds is optional.",
+    "category": "Government & Law",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q057",
+    "question": "What is the name of the tour guides who tell visitors stories about the Tower of London's history?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Knights",
+      "Chartists",
+      "Suffragettes",
+      "Beefeaters"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Tours at the Tower of London are given by the Yeoman Warders, also known as Beefeaters.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q058",
+    "question": "Which TWO countries developed Concorde, the world's only supersonic commercial airliner?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Italy",
+      "Britain",
+      "Germany",
+      "France"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "Britain and France developed Concorde, the world's only supersonic commercial airliner.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q059",
+    "question": "Where is Snowdonia located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Scotland",
+      "Wales",
+      "England",
+      "Northern Ireland"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Snowdonia is a national park located in Wales.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q060",
+    "question": "Who wrote Sherlock Holmes?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Evelyn Waugh",
+      "Sir Kingsley Amis",
+      "Graham Greene",
+      "Sir Arthur Conan Doyle"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Sir Arthur Conan Doyle is the Scottish author who created Sherlock Holmes.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q061",
+    "question": "Which country was invaded by Germany in 1939, triggering WWII?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Austria",
+      "Italy",
+      "Russia",
+      "Poland"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Germany invaded Poland in 1939, leading Britain and France to declare war.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q062",
+    "question": "Who is the patron saint of Wales?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "St David",
+      "St George",
+      "St Patrick",
+      "St Andrew"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The patron saint of Wales is St David (celebrated on 1 March).",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q063",
+    "question": "The Lake District is the largest national park in England.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. The Lake District is England's largest national park.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q064",
+    "question": "What is the name of the area in London where famous theatres are located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Soho",
+      "Theatreland",
+      "Westminster",
+      "Hyde Park"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "London's West End, also known as 'Theatreland', is particularly well known for its theatres.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q065",
+    "question": "Which TWO of the following are key roles of school governors?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Monitoring student's behaviour",
+      "Monitoring and evaluating school performance",
+      "Setting the strategic direction of the school",
+      "Giving awards to the best students of the school"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "School governors have three key roles: setting the strategic direction of the school, ensuring accountability, and monitoring and evaluating school performance.",
+    "category": "Government & Law",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q066",
+    "question": "What led the American colonies to want their independence from Britain?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The British government wanted to control their borders",
+      "They were running out of resources",
+      "The British government wanted to tax them",
+      "There were not enough jobs for the local people"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The British government wanted to tax the American colonies, who argued there should be 'no taxation without representation'.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q067",
+    "question": "When did the Black Death take place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Golden Age",
+      "The Stone Age",
+      "The Middle Ages",
+      "The Iron Age"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Black Death arrived in Britain in 1348, during the Middle Ages.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q068",
+    "question": "Who was the leader of the suffragettes, the group that campaigned for women's right to vote?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Queen Victoria",
+      "Oliver Cromwell",
+      "Florence Nightingale",
+      "Emmeline Pankhurst"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Emmeline Pankhurst founded the Women's Social and Political Union (WSPU) and led the suffragettes.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q069",
+    "question": "Cardiff is the capital city of which country?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Scotland",
+      "Northern Ireland",
+      "Ireland",
+      "Wales"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The capital city of Wales is Cardiff.",
+    "category": "What is the UK?",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q070",
+    "question": "During the Great Depression in the 1930s, which industry was badly affected?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Housing construction",
+      "Shipbuilding",
+      "Automobile",
+      "Aviation"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "During the Great Depression in the 1930s, traditional heavy industries such as shipbuilding were badly affected.",
+    "category": "UK History",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q071",
+    "question": "Who was the first man in the world to run 1 mile in under 4 minutes?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Chris Hoy",
+      "Sir Roger Bannister",
+      "David Weir",
+      "Mo Farah"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Sir Roger Bannister was the first man in the world to run a mile in under four minutes, in 1954.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q072",
+    "question": "Which festival celebrates the end of Ramadan, when Muslims have fasted for a month?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Hanukkah",
+      "Vaisakhi",
+      "Eid ul Adha",
+      "Eid al-Fitr"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Eid al-Fitr celebrates the end of Ramadan, when Muslims have fasted for a month.",
+    "category": "Modern Society",
+    "source": "Exam 3"
+  },
+  {
+    "id": "q073",
+    "question": "What was the last battle between Great Britain and France?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Battle of Trafalgar",
+      "The Battle of Waterloo",
+      "The Battle of Hastings",
+      "The Battle of Agincourt"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In 1815, the French Wars ended with the defeat of Napoleon by the Duke of Wellington at the Battle of Waterloo.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q074",
+    "question": "Which flower is associated with Wales?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Daffodil",
+      "Rose",
+      "Shamrock",
+      "Thistle"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The flower associated with Wales is the daffodil.",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q075",
+    "question": "During the reign of Charles II, parts of London were destroyed. What was the cause of this destruction?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A war",
+      "A flood",
+      "A fire",
+      "An earthquake"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In 1666, during Charles II's reign, the Great Fire of London destroyed much of the city, including St Paul's Cathedral.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q076",
+    "question": "How often are general elections held in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Every 3 years",
+      "Every 4 years",
+      "Every 5 years",
+      "Every 10 years"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "MPs are elected at a General Election, which is held at least every five years.",
+    "category": "Government & Law",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q077",
+    "question": "Scotland has its own banknotes, which are valid everywhere in the UK.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Scottish banknotes are valid everywhere in the UK.",
+    "category": "What is the UK?",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q078",
+    "question": "What charity works to preserve important buildings, coastline and countryside in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Shelter",
+      "Age UK",
+      "Crisis",
+      "The National Trust"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The National Trust is a charity that works to preserve important buildings, coastline and countryside in the UK.",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q079",
+    "question": "Great Britain refers only to England, Wales and Scotland.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Great Britain refers only to England, Scotland and Wales, not to Northern Ireland.",
+    "category": "What is the UK?",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q080",
+    "question": "Who was the tribal leader who fought against the Romans?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Cleopatra",
+      "Claudia",
+      "Boudicca",
+      "St Augustine"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Boudicca, queen of the Iceni in eastern England, was one of the tribal leaders who fought against the Romans.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q081",
+    "question": "Who was voted the greatest Briton of all time in 2002?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Isaac Newton",
+      "Winston Churchill",
+      "Alexander Fleming",
+      "Mo Farah"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In 2002, Winston Churchill was voted the greatest Briton of all time by the public.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q082",
+    "question": "Which TWO houses form the UK Parliament?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The House of Lords",
+      "House of Members",
+      "House of Commons",
+      "House of Fraser"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "explanation": "The UK Parliament is formed of the House of Commons and the House of Lords.",
+    "category": "Government & Law",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q083",
+    "question": "Who is the head of the Church of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Prime Minister",
+      "The Archbishop of Canterbury",
+      "The Pope",
+      "The monarch"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The monarch is the head of the Church of England (while the Archbishop of Canterbury is its spiritual leader).",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q084",
+    "question": "What sort of event is the Grand National?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Rugby",
+      "Golf",
+      "Horse Racing",
+      "Tennis"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Grand National at Aintree near Liverpool is a famous horse racing event.",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q085",
+    "question": "What type of literature are The Canterbury Tales?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Poems",
+      "Novels",
+      "Jokes",
+      "Fables"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Geoffrey Chaucer wrote a series of poems in English called The Canterbury Tales about a group of people going on a pilgrimage.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q086",
+    "question": "When is Christmas Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "24th of December",
+      "25th of December",
+      "26th of December",
+      "27th of December"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Christmas Day is celebrated on the 25th of December.",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q087",
+    "question": "Who supported King Charles I during the Civil War?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Roundheads",
+      "Suffragettes",
+      "Quakers",
+      "Cavaliers"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "During the English Civil War, supporters of King Charles I were called Cavaliers, and supporters of Parliament were called Roundheads.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q088",
+    "question": "What battle is commemorated in the Bayeux Tapestry?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Battle of Waterloo",
+      "The Battle of Trafalgar",
+      "The Battle of Hastings",
+      "The Battle of Britain"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Battle of Hastings (1066) is commemorated in a great piece of embroidery known as the Bayeux Tapestry.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q089",
+    "question": "Where was Anne Boleyn, the wife of Henry VIII, executed?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Houses of Parliament",
+      "Stonehenge",
+      "Tower of London",
+      "Whitehall"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Anne Boleyn was accused of taking lovers and was executed at the Tower of London.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q090",
+    "question": "Racial crime and smoking in public places are examples of:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Civil offences",
+      "Criminal offences"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Racial crime and smoking in enclosed public places are examples of criminal offences.",
+    "category": "Government & Law",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q091",
+    "question": "What type of character was played by Charlie Chaplin?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A superhero",
+      "A tramp",
+      "A scientific genius",
+      "A bandit"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Sir Charles (Charlie) Chaplin became famous in silent movies for his tramp character.",
+    "category": "Modern Society",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q092",
+    "question": "You have to be at least 21 years old to stand as an MP.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Anyone aged 18 or over can stand for election as an MP.",
+    "category": "Government & Law",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q093",
+    "question": "Who developed radar?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "John Logie Baird",
+      "Sir Frank Whittle",
+      "Sir Christopher Cockerell",
+      "Sir Robert Watson-Watt"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Sir Robert Watson-Watt developed radar.",
+    "category": "UK History",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q094",
+    "question": "Where is the official home of the Prime Minister?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "18 Oxford Street",
+      "Buckingham Palace",
+      "Windsor Castle",
+      "10 Downing Street"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The official home of the Prime Minister is 10 Downing Street in London.",
+    "category": "Government & Law",
+    "source": "Exam 4"
+  },
+  {
+    "id": "q095",
+    "question": "When does Easter take place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "November or December",
+      "January or February",
+      "March or April",
+      "May or June"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Easter takes place in March or April.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q096",
+    "question": "Which of the following is NOT a valid UK coin?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1p",
+      "5p",
+      "25p",
+      "£1"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "There are no 25p coins in UK currency. Valid coins are 1p, 2p, 5p, 10p, 20p, 50p, £1 and £2.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q097",
+    "question": "Where is the Eden Project located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Dorset",
+      "Cornwall",
+      "Devon",
+      "Somerset"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Eden Project is located in Cornwall, in the south west of England.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q098",
+    "question": "St Helena and the Falkland Islands are part of Great Britain.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. St Helena and the Falkland Islands are British overseas territories — linked to the UK but not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q099",
+    "question": "Which TWO of the following are fundamental principles of British life?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Monarchy",
+      "The rule of law",
+      "Democracy",
+      "Join a political party"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "The fundamental principles of British life include democracy, the rule of law, individual liberty, tolerance of different faiths and beliefs, and participation in community life.",
+    "category": "Values & Principles",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q100",
+    "question": "Where should you register if you want to be eligible for jury service?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The electoral register",
+      "Your local church",
+      "The NHS",
+      "The British Embassy"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "People on the electoral register aged 18 to 70 are randomly selected to serve on a jury.",
+    "category": "Government & Law",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q101",
+    "question": "What sort of church is the Church of Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Catholic",
+      "Baptist",
+      "Presbyterian",
+      "Methodist"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In Scotland, the national Church is the Church of Scotland, which is a Presbyterian Church.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q102",
+    "question": "When do television and newspapers have stories that are jokes until midday?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Valentine's Day",
+      "Boxing Day",
+      "Halloween",
+      "April Fool's Day"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "On April Fool's Day (1 April), people play jokes on each other until midday and the media often publish April Fool stories.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q103",
+    "question": "Which king was defeated by Oliver Cromwell during the Civil War and hid in an oak tree before escaping to Europe?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Richard III",
+      "Charles II",
+      "James I",
+      "Henry IV"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Charles II escaped from Worcester, famously hiding in an oak tree on one occasion, before fleeing to Europe.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q104",
+    "question": "Who was the father of Queen Elizabeth I?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Edward I",
+      "Henry V",
+      "Henry VII",
+      "Henry VIII"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The father of Queen Elizabeth I was Henry VIII (her mother was Anne Boleyn).",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q105",
+    "question": "Complaints against the police can ONLY be made by writing to the Police Complaints Commissioner.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Anyone can complain about the police by going to a police station and writing to the Chief Constable, or to an independent body.",
+    "category": "Government & Law",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q106",
+    "question": "Who is the patron saint of Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "St George",
+      "St Patrick",
+      "St Andrew",
+      "St David"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The patron saint of Northern Ireland is St Patrick (celebrated on 17 March).",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q107",
+    "question": "What is the name of the 18th-century period when new ideas about politics, philosophy and science were developed?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Enlightenment",
+      "The Glorious Revolution",
+      "The Swinging Sixties",
+      "The Reformation"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "During the 18th century, new ideas about politics, philosophy and science were developed in a period called 'the Enlightenment'.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q108",
+    "question": "Which of the following statements is TRUE about Mary Stuart ('Mary, Queen of Scots')?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Mary Stuart ('Mary, Queen of Scots') was a Protestant",
+      "Mary Stuart ('Mary, Queen of Scots') was a Catholic"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Mary Stuart ('Mary, Queen of Scots') was a Catholic.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q109",
+    "question": "Which of the following is an example of civil law?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "To sell tobacco products to anyone under the age of 18",
+      "To buy alcohol for people who are under the age of 18",
+      "Discrimination in the workplace",
+      "To carry a weapon of any kind, even if it is for self-defence"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Discrimination in the workplace is an example of civil law; the other three are criminal offences.",
+    "category": "Government & Law",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q110",
+    "question": "In which battle did Admiral Nelson die?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Battle of Hastings",
+      "The Battle of Waterloo",
+      "The Battle of Trafalgar",
+      "The Battle of Bannockburn"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Admiral Nelson was in charge of the British fleet at the Battle of Trafalgar (1805) and was killed in the battle.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q111",
+    "question": "William of Orange was asked by Protestants to invade England and took over the throne with no resistance. What was this event called?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The 'Glorious Revolution'",
+      "The Restoration",
+      "The 'Great Depression'",
+      "The 'Blitz'"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The bloodless takeover by William of Orange in 1688 was called the 'Glorious Revolution'.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q112",
+    "question": "What sort of charity is 'Friends of the Earth'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An environmental charity",
+      "A medical research charity",
+      "A charity working with pets",
+      "A charity working with older people"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Friends of the Earth is an environmental charity.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q113",
+    "question": "If a husband forces his wife to have sex he can be charged with rape.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Rape within marriage is a criminal offence in the UK.",
+    "category": "Government & Law",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q114",
+    "question": "In which country of the British Empire did the Boer War (1899–1902) take place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Netherlands",
+      "Falkland Islands",
+      "Gibraltar",
+      "South Africa"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Boer War (1899–1902) took place in South Africa with settlers from the Netherlands called the Boers.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q115",
+    "question": "Which of the following actions is known as 'canvassing'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Donating blood to help people",
+      "Volunteering for an environmental charity",
+      "Caring for animals at a local rescue shelter",
+      "Persuading people to vote for a political party"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Members of political parties persuade people to vote for their candidates by handing out leaflets or knocking on doors; this is called 'canvassing'.",
+    "category": "Government & Law",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q116",
+    "question": "Which novel written by J.R.R. Tolkien was voted the country's best-loved novel in 2003?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Oliver Twist",
+      "James Bond",
+      "Pride and Prejudice",
+      "The Lord of the Rings"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "In 2003, The Lord of the Rings by J.R.R. Tolkien was voted the country's best-loved novel.",
+    "category": "Modern Society",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q117",
+    "question": "When did Germany invade Poland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1942",
+      "1941",
+      "1940",
+      "1939"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Germany invaded Poland in 1939, starting the Second World War.",
+    "category": "UK History",
+    "source": "Exam 5"
+  },
+  {
+    "id": "q118",
+    "question": "As a British citizen, what are your responsibilities (choose TWO answers)?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "To respect and obey the law",
+      "To walk your dog only during the day",
+      "To go to church on Sunday",
+      "To look after yourself and your family"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "British citizens and permanent residents should respect and obey the law, look after themselves and their family, respect the rights of others, treat others with fairness, and look after their area and the environment.",
+    "category": "Values & Principles",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q119",
+    "question": "Who made the first coins to be minted in Britain?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The people of the Stone Age",
+      "The Anglo-Saxons",
+      "The people of the Iron Age",
+      "The Romans"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The people of the Iron Age made the first coins to be minted in Britain, some inscribed with the names of Iron Age kings.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q120",
+    "question": "Who built the Tower of London?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "William the Conqueror",
+      "Queen Victoria",
+      "Queen Elizabeth I",
+      "Oliver Cromwell"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The White Tower in the Tower of London was built on the orders of William the Conqueror.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q121",
+    "question": "There are 15 national parks in England, Wales and Scotland. What are national parks?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Giant greenhouses",
+      "Land formations of columns made from volcanic lava",
+      "Areas of protected countryside",
+      "Medieval buildings"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "National Parks are areas of protected countryside that everyone can visit, and where people live, work and look after the landscape.",
+    "category": "Modern Society",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q122",
+    "question": "Northern Ireland has its own established church.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. There is no established Church in Wales or Northern Ireland.",
+    "category": "Modern Society",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q123",
+    "question": "Which THREE territories form Great Britain?",
+    "type": "multiple",
+    "requiredSelections": 3,
+    "options": [
+      "Wales",
+      "Northern Ireland",
+      "England",
+      "Scotland"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "'Great Britain' refers only to England, Scotland and Wales, not to Northern Ireland.",
+    "category": "What is the UK?",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q124",
+    "question": "How often is 'Prime Minister's Questions' held in Parliament?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Every day",
+      "Every week",
+      "Every two weeks",
+      "Once a month"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Prime Minister's Questions takes place every week while Parliament is sitting.",
+    "category": "Government & Law",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q125",
+    "question": "Which king was executed in 1649?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "James I",
+      "Charles II",
+      "James VII",
+      "Charles I"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "King Charles I was executed in 1649 after being defeated in the English Civil War.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q126",
+    "question": "Where was William Shakespeare born?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Manchester",
+      "Oldham",
+      "Stratford-upon-Avon",
+      "Lincolnshire"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "William Shakespeare was born in Stratford-upon-Avon, England.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q127",
+    "question": "Which TWO of the following are famous British Paralympians?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Dame Kelly Holmes",
+      "Baroness Tanni Grey-Thompson",
+      "Jayne Torvill",
+      "Ellie Simmonds"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "Baroness Tanni Grey-Thompson (wheelchair racing) and Ellie Simmonds (swimming) are famous British Paralympians.",
+    "category": "Modern Society",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q128",
+    "question": "Who was reigning in England when English settlers first began to colonise the eastern coast of America?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Queen Victoria",
+      "Henry VIII",
+      "Elizabeth I",
+      "Charles II"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "During Elizabeth I's reign, English settlers first began to colonise the eastern coast of America.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q129",
+    "question": "Scotland and Wales use a system called 'individual registration' where all those entitled to vote must complete their own registration form.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Northern Ireland uses the 'individual registration' system where all those entitled to vote must complete their own registration form.",
+    "category": "Government & Law",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q130",
+    "question": "On what day is the birth of Jesus Christ celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Father's Day",
+      "Christmas Day",
+      "New Year",
+      "Boxing Day"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Christmas Day (25 December) celebrates the birth of Jesus Christ.",
+    "category": "Modern Society",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q131",
+    "question": "What sort of battle was the 'Battle of Britain', fought between Germany and Britain in the summer of 1940?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A battle in the sea",
+      "An aerial battle",
+      "A battle in the mountains",
+      "A battle without rifles"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Battle of Britain was a crucial aerial battle fought in the summer of 1940.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q132",
+    "question": "Where is Swansea located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "England",
+      "Northern Ireland",
+      "Scotland",
+      "Wales"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Swansea is located in Wales.",
+    "category": "What is the UK?",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q133",
+    "question": "Which TWO political parties formed a coalition in 2010?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The Conservative Party",
+      "The Green Party",
+      "The Labour Party",
+      "The Liberal Democrats"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "In May 2010, the Conservative Party and the Liberal Democrats formed a coalition government led by David Cameron.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q134",
+    "question": "Who established the Church of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Henry VIII",
+      "Oliver Cromwell",
+      "Winston Churchill",
+      "William of Orange"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Henry VIII established the Church of England so he could divorce his first wife, Catherine of Aragon.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q135",
+    "question": "In 1348, one third of the population in England, Wales and Scotland died as a result of which disease?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Measles",
+      "Leprosy",
+      "Smallpox",
+      "The Black Death"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "In 1348, the Black Death (a form of plague) killed about one third of the population of England, Wales and Scotland.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q136",
+    "question": "Haggis is a traditional food from which area?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Wales",
+      "England",
+      "Northern Ireland",
+      "Scotland"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Haggis is a traditional food from Scotland.",
+    "category": "Modern Society",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q137",
+    "question": "Which court deals with minor criminal offences in Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Sheriff Court",
+      "The Magistrates' Court",
+      "The Crown Court",
+      "The Justice of the Peace Court"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "In Scotland, minor criminal offences go to a Justice of the Peace Court.",
+    "category": "Government & Law",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q138",
+    "question": "Which TWO of the following records give us information about England during the reign of William I?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The Magna Carta",
+      "The Domesday Book",
+      "The Bayeux Tapestry",
+      "The Canterbury Tales"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "The Domesday Book and the Bayeux Tapestry give us information about England during William the Conqueror's reign.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q139",
+    "question": "In 1913, the British government promised 'Home Rule' for Ireland. Why were changes in Ireland delayed until 1921?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Due to the outbreak of the First World War",
+      "Due to the outbreak of the Second World War",
+      "Because there was not a king on the British throne",
+      "Due to the outbreak of the Black Death"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The outbreak of the First World War in 1914 led the British government to postpone any changes in Ireland.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q140",
+    "question": "Which of the following statements about Elizabeth I is TRUE?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Elizabeth I was a Protestant and she succeeded in finding a balance between the views of the Catholics and the more extreme Protestants.",
+      "Elizabeth I was a Catholic and she succeeded in finding a balance between the views of the Catholics and the more extreme Protestants."
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Elizabeth I was a Protestant and succeeded in finding a balance between Catholics and more extreme Protestants.",
+    "category": "UK History",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q141",
+    "question": "Which TWO documents do you need to apply for a National Insurance number?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "A document with your address on it, such as a tenancy agreement",
+      "Documents that prove that you have permission to work in the UK",
+      "A contract from your employer",
+      "Documents that prove your identity"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "To apply for a National Insurance number you need documents that prove your identity and that you have permission to work in the UK.",
+    "category": "Government & Law",
+    "source": "Exam 6"
+  },
+  {
+    "id": "q142",
+    "question": "As a British citizen, which TWO of the following should you do?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Respect and obey the law",
+      "Vote in all elections",
+      "Take part in religious activities",
+      "Look after the area in which you live and the environment"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "As a British citizen you should respect and obey the law and look after the area in which you live and the environment.",
+    "category": "Values & Principles",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q143",
+    "question": "When is Halloween celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "5th of November",
+      "11th of November",
+      "31st of October",
+      "1st of April"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Halloween is celebrated on the 31st of October.",
+    "category": "Modern Society",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q144",
+    "question": "The Bill of Rights in 1689 gave women the right to vote.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The Bill of Rights (1689) confirmed the rights of Parliament and the limits of the king's power.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q145",
+    "question": "What is the name of the most famous cricket competition played between England and Australia?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Ashes",
+      "The Six Nations Championship",
+      "The Grand National",
+      "The Australian Open"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The most famous cricket competition is the Ashes, a series of Test matches played between England and Australia.",
+    "category": "Modern Society",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q146",
+    "question": "What was the biggest source of employment during the 18th century?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Fishing",
+      "Teaching",
+      "Aircraft industry",
+      "Manufacturing"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "During the 18th century, manufacturing jobs became the main source of employment in Britain.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q147",
+    "question": "In 1314 the Scottish, led by Robert the Bruce, defeated the English at the Battle of Bannockburn, and Scotland remained unconquered by the English.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Robert the Bruce defeated the English at the Battle of Bannockburn in 1314.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q148",
+    "question": "Which of the following is an example of a criminal offence?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Smoking in public places where it is not allowed",
+      "Disputes about faulty goods or services",
+      "Disputes about an unfair dismissal in the workplace",
+      "A dispute between the landlord and tenants who have not paid the rent"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Smoking in enclosed public places where it is not allowed is a criminal offence; the other three are civil law matters.",
+    "category": "Government & Law",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q149",
+    "question": "Which Scottish clan was killed for not taking the oath to King William?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The MacLaine of Lochbuie",
+      "The McDowalls of Garthland",
+      "The Macpherson of Cluny",
+      "The MacDonalds of Glencoe"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The MacDonalds of Glencoe were killed in 1692 because they were late in taking the oath.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q150",
+    "question": "Which TWO issues can the devolved administrations pass laws on?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Defence",
+      "Social security",
+      "Health",
+      "Education"
+    ],
+    "correctIndices": [
+      2,
+      3
+    ],
+    "explanation": "Defence, foreign affairs, immigration, taxation and social security remain under central UK government control, whereas health and education are controlled by devolved administrations.",
+    "category": "Government & Law",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q151",
+    "question": "The assassination of Archduke Franz Ferdinand of Austria in 1914 led to which of the following wars?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Crimean War",
+      "The First World War",
+      "The Civil War",
+      "The Second World War"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "On 28 June 1914, Archduke Franz Ferdinand of Austria was assassinated, setting off the First World War (1914–18).",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q152",
+    "question": "What is the capital city of Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Glasgow",
+      "St Andrews",
+      "Edinburgh",
+      "Aberdeen"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The capital city of Scotland is Edinburgh.",
+    "category": "What is the UK?",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q153",
+    "question": "In 1833 the Emancipation Act abolished slavery throughout the British Empire.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. In 1833 the Emancipation Act abolished slavery throughout the British Empire.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q154",
+    "question": "What is the name of the process by which many Scottish landlords destroyed individual small farms ('crofts') to make space for large flocks of sheep and cattle?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Black Death",
+      "The Corn Removal",
+      "The Highland Clearances",
+      "The Enlightenment"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "This process became known as the 'Highland Clearances'.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q155",
+    "question": "The Falkland Islands are a British overseas territory and are part of the United Kingdom.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The Falkland Islands are a British overseas territory linked to the UK, not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q156",
+    "question": "Which TWO of the following are English Civil War battles?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The Battle of Waterloo",
+      "The Battle of Marston Moor",
+      "The Battle of Naseby",
+      "The Battle of Agincourt"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "The Battles of Marston Moor and Naseby were key battles of the English Civil War.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q157",
+    "question": "What was the name of the activist group who fought for women's right to vote?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Chartists",
+      "Beefeaters",
+      "Suffragettes",
+      "Quakers"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Women campaigning for the right to vote formed the women's suffrage movement and became known as the 'suffragettes'.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q158",
+    "question": "What UK landmark was voted as Britain's favourite view in 2007?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Big Ben",
+      "Lake District",
+      "Snowdonia",
+      "The London Eye"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In 2007, television viewers voted Wastwater in the Lake District as Britain's favourite view.",
+    "category": "Modern Society",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q159",
+    "question": "Who were the first people to live in Britain in what we call the Stone Age?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Farmers",
+      "Peasants",
+      "Hunter-gatherers",
+      "Pirates"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The first people to live in Britain in the Stone Age were hunter-gatherers.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q160",
+    "question": "What is the name of the movement against the authority of the Pope and the ideas of the Catholic Church that took place during the reign of Henry VIII?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Reformation",
+      "The Enlightenment",
+      "The Glorious Revolution",
+      "The Renaissance"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The Reformation was the movement against the authority of the Pope and the practices of the Roman Catholic Church.",
+    "category": "UK History",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q161",
+    "question": "What do you need to do to apply for a National Insurance number?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Contact the NHS",
+      "Contact the Department for Work and Pensions (DWP)",
+      "Contact your local MP",
+      "Ask your employer to get it for you"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you have permission to work in the UK, you need to contact the Department for Work and Pensions (DWP) to get a National Insurance number.",
+    "category": "Government & Law",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q162",
+    "question": "Which of the following is a major horse-racing event in England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Wimbledon Championship",
+      "Royal Ascot",
+      "The Open Championship",
+      "The Six Nations Championship"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Royal Ascot is a famous five-day horse-racing event in Berkshire attended by members of the Royal Family.",
+    "category": "Modern Society",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q163",
+    "question": "How many members form a jury in Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "12",
+      "14",
+      "15",
+      "20"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In Scotland a jury has 15 members (in England, Wales and Northern Ireland it has 12).",
+    "category": "Government & Law",
+    "source": "Exam 7"
+  },
+  {
+    "id": "q164",
+    "question": "Which flower is associated with Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Shamrock",
+      "The Rose",
+      "The Daffodil",
+      "The Thistle"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The flower associated with Scotland is the thistle.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q165",
+    "question": "When is St David's Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1st March",
+      "17th March",
+      "23rd April",
+      "17th April"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "St David's Day, patron saint of Wales, is celebrated on 1 March.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q166",
+    "question": "What happened to Mary, Queen of Scots, after she spent 20 years in prison?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "She became Queen of England",
+      "She was sent to France",
+      "She escaped to Denmark",
+      "She was executed"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Mary, Queen of Scots, was executed after being accused of plotting against Elizabeth I.",
+    "category": "UK History",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q167",
+    "question": "What did Francis Crick co-discover?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The MRI (magnetic resonance imaging) scanner",
+      "The jet engine",
+      "IVF (in-vitro fertilisation) therapy",
+      "The structure of the DNA molecule"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Francis Crick co-discovered the structure of the DNA molecule in 1953 and won the Nobel Prize.",
+    "category": "UK History",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q168",
+    "question": "How many national parks are there in England, Wales and Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "25",
+      "15",
+      "18",
+      "42"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "There are 15 national parks in England, Wales and Scotland.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q169",
+    "question": "Is Northern Ireland part of Great Britain?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No. 'Great Britain' refers only to England, Scotland and Wales, not to Northern Ireland.",
+    "category": "What is the UK?",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q170",
+    "question": "If you are a dog owner, which TWO things should your dog's collar have when you go out for a walk?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The owner's address",
+      "The owner's name",
+      "The dog's breed",
+      "The dog's name"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "All dogs in public places must wear a collar showing the name and address of the owner.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q171",
+    "question": "A responsibility of MPs is to represent everyone in their _______.",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "County",
+      "Estate",
+      "District",
+      "Constituency"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "A responsibility of MPs is to represent everyone in their constituency.",
+    "category": "Government & Law",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q172",
+    "question": "What was achieved with the Magna Carta?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "It restricted the King's power",
+      "It increased the King's power",
+      "It restricted the rights of the farmers",
+      "It increased women's power"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The Magna Carta established that even the king was subject to the law, protecting the rights of the nobility and restricting the king's power to collect taxes or change laws.",
+    "category": "UK History",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q173",
+    "question": "Female genital mutilation (FGM) or taking a girl or woman abroad for FGM is illegal in the UK and is a criminal offence.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. FGM and taking a girl or woman abroad for FGM are criminal offences in the UK.",
+    "category": "Government & Law",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q174",
+    "question": "In what year were women over 30 first given the right to vote?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1918",
+      "1925",
+      "1949",
+      "1914"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "In 1918, women over the age of 30 were given voting rights and the right to stand for Parliament.",
+    "category": "UK History",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q175",
+    "question": "Which TWO of the following are British overseas territories?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "St Helena",
+      "Solomon Islands",
+      "Mauritius",
+      "The Falkland Islands"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "St Helena and the Falkland Islands are British overseas territories, linked to the UK but not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q176",
+    "question": "Who designed the Cenotaph?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Norman Foster",
+      "Lancelot 'Capability' Brown",
+      "Sir Edwin Lutyens",
+      "Isambard Kingdom Brunel"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Sir Edwin Lutyens designed many war memorials throughout the world, including the Cenotaph in Whitehall.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q177",
+    "question": "How often are members of the Welsh Parliament (Senedd) elected?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Every 5 years",
+      "Every 2 years",
+      "Every 4 years",
+      "Every 3 years"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In the official Life in the UK handbook, Welsh Senedd (Assembly) elections are stated as being held every four years using a form of proportional representation.",
+    "category": "Government & Law",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q178",
+    "question": "During which period did The Beatles become popular and social laws were liberalised?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1950s"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The 1960s ('Swinging Sixties') saw growth in British fashion, cinema and pop music (The Beatles, The Rolling Stones) and liberalisation of social laws such as divorce and abortion.",
+    "category": "UK History",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q179",
+    "question": "The Man Booker Prize is awarded in which of the following categories?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Films",
+      "Sport",
+      "Literature",
+      "Music"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Man Booker Prize for Fiction is awarded annually for the best fiction novel (literature).",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q180",
+    "question": "What sort of election takes place when a Member of Parliament (MP) dies or resigns?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Coalition",
+      "Pre-selection",
+      "Random selection",
+      "By-election"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "If an MP dies or resigns, a fresh election called a by-election is held in their constituency.",
+    "category": "Government & Law",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q181",
+    "question": "What is the Turner Prize?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A literature award",
+      "A music award",
+      "A contemporary art award",
+      "A theatre award"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Turner Prize was established in 1984 and celebrates contemporary visual art.",
+    "category": "Modern Society",
+    "source": "Exam 8"
+  },
+  {
+    "id": "q182",
+    "question": "Which flower is associated with Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The daffodil",
+      "The thistle",
+      "The shamrock",
+      "The rose"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The flower associated with Northern Ireland is the shamrock.",
+    "category": "Modern Society",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q183",
+    "question": "£100 is the highest value banknote in circulation in the UK.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The highest Bank of England note in general circulation is £50 (banknotes are £5, £10, £20, £50).",
+    "category": "Modern Society",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q184",
+    "question": "Where is the Lake District National Park located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Scotland",
+      "Wales",
+      "England",
+      "Northern Ireland"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Lake District National Park is located in England.",
+    "category": "Modern Society",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q185",
+    "question": "What is the capital city of Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Cork",
+      "Edinburgh",
+      "Belfast",
+      "Dublin"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The capital city of Northern Ireland is Belfast.",
+    "category": "What is the UK?",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q186",
+    "question": "Northern Ireland uses a system called 'individual registration' and all those entitled to vote must complete their own registration form.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Northern Ireland uses individual registration for voting.",
+    "category": "Government & Law",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q187",
+    "question": "Which TWO of the following policies are NOT controlled by the devolved administrations?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Health",
+      "Education",
+      "Defence",
+      "Immigration"
+    ],
+    "correctIndices": [
+      2,
+      3
+    ],
+    "explanation": "Defence, foreign affairs, immigration, taxation and social security remain under central UK government control.",
+    "category": "Government & Law",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q188",
+    "question": "How old do citizens of the UK, the Irish Republic or the Commonwealth have to be to stand for public office?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "18",
+      "21",
+      "16",
+      "25"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Most citizens of the UK, the Irish Republic or the Commonwealth aged 18 or over can stand for public office.",
+    "category": "Government & Law",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q189",
+    "question": "How did the government promote policies of free trade during the Victorian Age?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Abolishing a number of taxes on imported goods",
+      "Abolishing the exportation of local produce",
+      "Preventing the importation of cheap raw materials",
+      "Preventing the importation of cheap grain"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "During Victorian times, the government promoted free trade by abolishing a number of taxes on imported goods, such as repealing the Corn Laws in 1846.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q190",
+    "question": "Who was Admiral Nelson?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "One of the tribal leaders who fought against the Romans",
+      "A British officer in charge of the British army at the Battle of Waterloo",
+      "A British general who established the authority of the English Parliament",
+      "A British officer in charge of the British fleet at the Battle of Trafalgar"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Admiral Nelson commanded the British fleet at the Battle of Trafalgar (1805) against the French and Spanish fleets and was killed in the battle.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q191",
+    "question": "During the Middle Ages, who were the serfs?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Peasants who had a small area of their lord's agricultural land",
+      "Soldiers who fought at the Battle of Trafalgar",
+      "Noblemen who formed part of the king's council of advisers",
+      "A group of skilled people from Holland who came to England during the Middle Ages"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Serfs were peasants who had a small area of their lord's land where they could grow food in return for working for the lord.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q192",
+    "question": "Which invention led to the rapid development of industry in Britain during the 18th and 19th centuries?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Radar",
+      "Steam power",
+      "The jet engine",
+      "The Turing machine"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Industrial Revolution happened because of the development of machinery and the use of steam power.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q193",
+    "question": "MPs can only be contacted by post.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. You can contact MPs by letter or telephone at their constituency office or House of Commons office, or visit them in person at local 'surgeries'.",
+    "category": "Government & Law",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q194",
+    "question": "Which English king introduced the Domesday Book?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "King Henry V",
+      "King Henry IV",
+      "William the Conqueror",
+      "Harold, the Saxon king of England"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "William the Conqueror ordered the Domesday Book to record towns, villages, landowners and animals across England.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q195",
+    "question": "What did 'the Butler Act' (Education Act 1944) introduce?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Free primary education in England, Wales and Scotland",
+      "Free university fees in England, Wales, Scotland and Northern Ireland",
+      "Free primary and secondary education in England, Wales and Scotland",
+      "Free secondary education in England and Wales"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Education Act 1944 ('The Butler Act') introduced free secondary education in England and Wales.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q196",
+    "question": "What is the small claims procedure?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An informal way of helping people to settle minor disputes without spending a lot of time and money using a lawyer",
+      "A procedure that helps people to make small home insurance claims in certain circumstances"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The small claims procedure is an informal way of helping people settle minor disputes without spending a lot of time and money on a lawyer.",
+    "category": "Government & Law",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q197",
+    "question": "What building was constructed in Hyde Park to hold the Great Exhibition of 1851?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Crystal Palace",
+      "Buckingham Palace",
+      "Kensington Palace",
+      "Apsley House"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "In 1851, the Great Exhibition opened in Hyde Park in the Crystal Palace, a huge building made of steel and glass.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q198",
+    "question": "Who was Florence Nightingale?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An economist",
+      "A painter",
+      "A nurse",
+      "A poet"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Florence Nightingale was a nurse and is often regarded as the founder of modern nursing.",
+    "category": "UK History",
+    "source": "Exam 9"
+  },
+  {
+    "id": "q199",
+    "question": "Who is the patron saint of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "St George",
+      "St Patrick",
+      "St David",
+      "St Andrew"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The patron saint of England is St George (celebrated on 23 April).",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q200",
+    "question": "Where is Loch Lomond and the Trossachs National Park located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "England",
+      "Wales",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Loch Lomond and the Trossachs National Park is located in the west of Scotland.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q201",
+    "question": "When is Boxing Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "31st October",
+      "26th December",
+      "24th December",
+      "1st January"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Boxing Day is the day after Christmas Day (26 December) and is a public holiday.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q202",
+    "question": "What do you need to drive on public roads in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An 'L' plate",
+      "A National Insurance Number",
+      "A valid driving licence",
+      "An 'R' plate"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In the UK, you must have a valid driving licence to drive on public roads.",
+    "category": "Government & Law",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q203",
+    "question": "Where does 'the Fringe' festival take place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Fraserburgh",
+      "Edinburgh",
+      "Inverness",
+      "St Andrews"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Edinburgh Festival Fringe ('the Fringe') takes place in Edinburgh, Scotland, every summer.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q204",
+    "question": "How many members does the Welsh Parliament (Senedd) have?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "150",
+      "120",
+      "90",
+      "60"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "According to the official handbook, the Welsh Parliament (Senedd) has 60 members.",
+    "category": "Government & Law",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q205",
+    "question": "The names or photographs of young people found guilty of a crime in a Youth Court can be published in newspapers or used by the media.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Members of the public are not allowed in Youth Courts, and the name or photographs of the accused young person cannot be published by the media.",
+    "category": "Government & Law",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q206",
+    "question": "What was Sir Edward Elgar famous for?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "He was a musician",
+      "He was a tennis player",
+      "He was a comedian",
+      "He was an actor"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Sir Edward Elgar (1857–1934) was a composer/musician best known for the Pomp and Circumstance Marches (including Land of Hope and Glory).",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q207",
+    "question": "Which of the following is NOT a British banknote?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "£50",
+      "£25",
+      "£20",
+      "£5"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "There are no £25 notes in the UK. Valid banknotes are £5, £10, £20 and £50.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q208",
+    "question": "Where does the Scottish Grand National take place?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Fife",
+      "Edinburgh",
+      "Ayr",
+      "St Andrews"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Scottish Grand National horse race takes place at Ayr.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q209",
+    "question": "The laws passed after the Glorious Revolution marked the beginning of the ______.",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Constitutional monarchy",
+      "Constitutional republic"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The laws passed after the Glorious Revolution (1688) marked the beginning of the constitutional monarchy.",
+    "category": "UK History",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q210",
+    "question": "What did the Habeas Corpus Act of 1679 introduce?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "That every prisoner has a right to a court hearing",
+      "A salary for Members of Parliament (MPs)",
+      "Financial help for the unemployed, old-age pensions and free school meals",
+      "Measures to improve the conditions of workers"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The Habeas Corpus Act (1679) guaranteed that no one could be held prisoner unlawfully and that every prisoner has a right to a court hearing.",
+    "category": "UK History",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q211",
+    "question": "What is 'the Proms'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An annual event that gives awards in categories such as best British group",
+      "An annual cultural festival largely in Welsh",
+      "An eight-week summer season of daily orchestral classical music concerts",
+      "Light-hearted plays with music and comedy"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Proms is an eight-week summer season of orchestral classical music taking place at venues including the Royal Albert Hall in London.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q212",
+    "question": "What was Sir Isaac Newton known for?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The discovery of insulin",
+      "The discovery of gravity",
+      "The discovery of penicillin",
+      "The discovery of steam power"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Isaac Newton published Philosophiae Naturalis Principia Mathematica, showing how gravity applied to the whole universe, and also discovered that white light is made up of the colours of the rainbow.",
+    "category": "UK History",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q213",
+    "question": "When did the First World War come to an end?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "In 1922",
+      "In 1918",
+      "In 1945",
+      "In 1943"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The First World War ended at 11.00 am on 11 November 1918.",
+    "category": "UK History",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q214",
+    "question": "Who built a wall in the north of England to keep out the Picts (ancestors of the Scottish people)?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Boudicca",
+      "Emperor Hadrian",
+      "Emperor Claudius",
+      "Julius Caesar"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Emperor Hadrian built Hadrian's Wall in the north of England to keep out the Picts.",
+    "category": "UK History",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q215",
+    "question": "Which TWO universities participate in an annual rowing race on the River Thames?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The University of Oxford",
+      "The University of Cambridge",
+      "The University of Manchester",
+      "The University of Warwick"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "There is a famous annual rowing race (The Boat Race) on the River Thames between Oxford and Cambridge Universities.",
+    "category": "Modern Society",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q216",
+    "question": "Does Britain have a written constitution?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No. The British constitution is not written down in any single document, so it is described as 'unwritten'.",
+    "category": "Government & Law",
+    "source": "Exam 10"
+  },
+  {
+    "id": "q217",
+    "question": "Is St Helena part of the UK?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No. St Helena is a British overseas territory linked to the UK, but not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q218",
+    "question": "Where is Theatreland located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Docklands",
+      "London's East End",
+      "London's West End",
+      "London's South End"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "London's West End is known as 'Theatreland' for its many famous theatres.",
+    "category": "Modern Society",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q219",
+    "question": "What is the name of the UK currency?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Euro",
+      "Pound Sterling",
+      "Peso",
+      "Dollar"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The currency in the UK is the pound sterling (symbol £).",
+    "category": "Modern Society",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q220",
+    "question": "What other name is given to Diwali?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Festival of Lights",
+      "Ash Wednesday",
+      "Good Friday",
+      "Easter Monday"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Diwali is often called the Festival of Lights.",
+    "category": "Modern Society",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q221",
+    "question": "Which TWO languages combined after the Norman Conquest to become the English language?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Latin",
+      "Anglo-Saxon",
+      "Proto-Celtic",
+      "Norman French"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "After the Norman Conquest, the king and noblemen spoke Norman French and peasants spoke Anglo-Saxon; gradually these two combined to form English.",
+    "category": "UK History",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q222",
+    "question": "By law, radio and television coverage of the political parties must be balanced and equal time has to be given to rival viewpoints.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Radio and TV political coverage must be balanced by law.",
+    "category": "Government & Law",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q223",
+    "question": "The UK government has never suspended the Northern Ireland Assembly.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The UK government has suspended the Northern Ireland Assembly on a few occasions.",
+    "category": "Government & Law",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q224",
+    "question": "What kind of church did Scotland establish in 1560?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A Catholic church",
+      "A Protestant church"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In 1560, the Scottish Parliament abolished the authority of the Pope and established a Protestant Church of Scotland with an elected leadership.",
+    "category": "UK History",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q225",
+    "question": "The Northern Ireland Assembly CANNOT make decisions on which TWO of the following issues?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Immigration",
+      "Education",
+      "Agriculture",
+      "Defence"
+    ],
+    "correctIndices": [
+      0,
+      3
+    ],
+    "explanation": "The Northern Ireland Assembly can legislate on education, agriculture, environment, health and social services, but NOT on immigration or defence.",
+    "category": "Government & Law",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q226",
+    "question": "What should you do to make a complaint about the police (choose TWO answers)?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Write a complaint letter to the House of Commons",
+      "Go to the police station directly",
+      "Write to the Chief Constable of the police force involved",
+      "Write to your MP"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "Anyone can complain about the police by going to a police station and writing to the Chief Constable of the police force involved (or contacting an independent body).",
+    "category": "Government & Law",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q227",
+    "question": "When is St Andrew's Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "17th April",
+      "31st December",
+      "1st March",
+      "30th November"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "St Andrew's Day, patron saint of Scotland, is celebrated on 30 November.",
+    "category": "Modern Society",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q228",
+    "question": "Who was the architect who rebuilt St Paul's Cathedral after the Great Fire of 1666?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Robert Adam",
+      "Sir Christopher Wren",
+      "Sir Norman Foster",
+      "Dame Zaha Hadid"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "London was rebuilt after the Great Fire of 1666 with a new St Paul's Cathedral designed by Sir Christopher Wren.",
+    "category": "UK History",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q229",
+    "question": "Who did Britain fight against in the Crimean War (1853–1856)?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Turkey",
+      "Russia",
+      "France",
+      "Germany"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "From 1853 to 1856, Britain fought alongside Turkey and France against Russia in the Crimean War.",
+    "category": "UK History",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q230",
+    "question": "How old do you have to be to buy alcohol in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is a criminal offence to sell alcohol to anyone under 18 or to buy alcohol for anyone under 18.",
+    "category": "Government & Law",
+    "source": "Exam 11"
+  },
+  {
+    "id": "q231",
+    "question": "Which of the following is a Crown dependency and NOT part of the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Shetland",
+      "Isle of Wight",
+      "Isle of Man",
+      "Anglesey"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Channel Islands and the Isle of Man are Crown dependencies linked with the UK, but not part of it.",
+    "category": "What is the UK?",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q232",
+    "question": "Is the BBC controlled by the government?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No. The BBC is the largest broadcaster in the world and is the only wholly state-funded media organisation that is independent of government.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q233",
+    "question": "How many members does the Northern Ireland Assembly have?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "12",
+      "60",
+      "90",
+      "108"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Northern Ireland Assembly has 90 elected members, known as MLAs (Members of the Legislative Assembly).",
+    "category": "Government & Law",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q234",
+    "question": "What was inscribed on the first coins to be minted in Britain during the Iron Age?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The names of Iron Age kings",
+      "The names of Iron Age gods",
+      "The names of trees",
+      "The names of animals"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The people of the Iron Age minted the first coins in Britain, some inscribed with the names of Iron Age kings.",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q235",
+    "question": "Towns, cities and rural areas in the UK are governed by government-appointed officials.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Towns, cities and rural areas in the UK are governed by democratically elected councils, often called 'local authorities'.",
+    "category": "Government & Law",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q236",
+    "question": "Where are the Tate Britain and Tate Modern art galleries located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Glasgow",
+      "Cardiff",
+      "London",
+      "Belfast"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Tate Britain and Tate Modern are located in London.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q237",
+    "question": "The version of the Bible created during King James I's reign is known as the:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Authorised Version",
+      "Reformed Version",
+      "Approved Version",
+      "Unique Version"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "This English translation of the Bible is known as the 'King James Version' or the 'Authorised Version'.",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q238",
+    "question": "Between 1680 and 1720 many refugees called Huguenots came to England. Which country did they come from?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Pakistan",
+      "Germany",
+      "India",
+      "France"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Between 1680 and 1720 many Protestant refugees called Huguenots came to England from France.",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q239",
+    "question": "What is the most famous tennis tournament played in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Queen's Club Championships",
+      "Wimbledon",
+      "Roland Garros",
+      "The Aegon Championships"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Wimbledon Championships is the most famous tennis tournament hosted in Britain.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q240",
+    "question": "Who invented the World Wide Web?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Tim Berners-Lee",
+      "Sir Peter Mansfield",
+      "Sir Ian Wilmut",
+      "Sir Robert Edwards"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The British computer scientist Sir Tim Berners-Lee invented the World Wide Web (first transfer on 25 December 1990).",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q241",
+    "question": "How are civil servants appointed and what political party do they belong to?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "They are chosen on merit and belong to the Liberal Democrats",
+      "They are chosen randomly and belong to the Conservative Party",
+      "They are chosen randomly and are politically neutral",
+      "They are chosen on merit and are politically neutral"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Civil servants are chosen on merit and are politically neutral — they are not political appointees.",
+    "category": "Government & Law",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q242",
+    "question": "What is known as the 'Dunkirk spirit'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "When the German air force bombed London and other British cities at night-time",
+      "The evacuation of Allied soldiers from France during World War II",
+      "When new social classes appeared after the Black Death",
+      "The period when Huguenot refugees came from France"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "During WWII, civilian volunteers in small boats helped the Royal Navy rescue over 300,000 Allied soldiers from the beaches around Dunkirk, giving rise to the phrase 'Dunkirk spirit'.",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q243",
+    "question": "You have to be at least 21 years old to serve on a jury.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Anyone on the electoral register aged 18 to 70 can serve on a jury.",
+    "category": "Government & Law",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q244",
+    "question": "Which major sports event took place in the UK in 2012?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Football World Cup",
+      "The Rugby World Cup",
+      "The Olympic Games",
+      "The Eurocup Basketball"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The UK has hosted the Olympic Games on three occasions: 1908, 1948 and 2012.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q245",
+    "question": "Charles I believed in the 'Divine Right of Kings', so he tried:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "To rule without Parliament",
+      "To rule with the approval of Parliament",
+      "To raise money for Parliament",
+      "To restore Catholicism in Britain"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Charles I believed the king was appointed directly by God and tried to rule without Parliament.",
+    "category": "UK History",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q246",
+    "question": "What is the Union Jack?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Flag of the Commonwealth",
+      "The Flag of the United Kingdom",
+      "The shield used by British Knights",
+      "A trade union to protect workers' rights"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Union Flag, the official flag of the United Kingdom, is also known as the Union Jack.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q247",
+    "question": "Which of the following statements is TRUE about women in Britain today?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Women in Britain today make up about half of the workforce.",
+      "Women in Britain today make up about one quarter of the workforce."
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Women in Britain today make up about half of the workforce.",
+    "category": "Modern Society",
+    "source": "Exam 12"
+  },
+  {
+    "id": "q248",
+    "question": "When is St George's Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "17th March",
+      "30th November",
+      "1st March",
+      "23rd April"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "St George's Day, patron saint of England, is celebrated on 23 April.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q249",
+    "question": "Which armed force fought in the Battle of Britain?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Royal Navy",
+      "The Police Force",
+      "The Naval Service",
+      "The Royal Air Force"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Royal Air Force (RAF) fought the German Luftwaffe in the Battle of Britain in 1940.",
+    "category": "UK History",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q250",
+    "question": "In the UK, you have to be 21 years old to be able to vote in a general election.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. The voting age of 18 was set in 1969 for UK general elections.",
+    "category": "Government & Law",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q251",
+    "question": "Which of the following poets was inspired by nature?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "John Masefield",
+      "Wilfred Owen",
+      "Siegfried Sassoon",
+      "William Wordsworth"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "British Romantic poets, including William Wordsworth, were inspired by nature.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q252",
+    "question": "Who was William Wilberforce?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A poet",
+      "A sportsman",
+      "A politician",
+      "A musician"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "William Wilberforce was an evangelical Christian and Member of Parliament who campaigned to abolish the slave trade.",
+    "category": "UK History",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q253",
+    "question": "Who is the spiritual leader of the Church of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Archbishop of Canterbury",
+      "The Archbishop of London",
+      "The Archbishop of Birmingham",
+      "The Archbishop of Manchester"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The spiritual leader of the Church of England is the Archbishop of Canterbury.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q254",
+    "question": "James I was King of which country before becoming King of England?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Wales",
+      "Ireland",
+      "France",
+      "Scotland"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "When Elizabeth I died, her cousin James VI of Scotland became King James I of England, Wales and Ireland.",
+    "category": "UK History",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q255",
+    "question": "Which of the following statements about shops in the UK is correct?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Most shops in the UK open seven days a week.",
+      "All shops in the UK close on Sundays and bank holidays."
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Most shops in the UK are open seven days a week, although trading hours on Sundays and public holidays are generally reduced.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q256",
+    "question": "Where is the National Horseracing Museum located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Edinburgh, Scotland",
+      "Newmarket, Suffolk",
+      "St Andrews, Scotland",
+      "Aintree near Liverpool"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The National Horseracing Museum is located in Newmarket, Suffolk.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q257",
+    "question": "Which of the following castles is located in Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Crathes Castle",
+      "Caernarfon Castle",
+      "Bodiam Castle",
+      "Powis Castle"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Crathes Castle is located in Scotland.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q258",
+    "question": "Who was a famous Art Deco ceramic designer?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Alexander McQueen",
+      "Thomas Chippendale",
+      "Clarice Cliff",
+      "Mary Quant"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Clarice Cliff was a famous British Art Deco ceramic designer.",
+    "category": "Modern Society",
+    "source": "Exam 13"
+  },
+  {
+    "id": "q259",
+    "question": "When is St Patrick's Day celebrated?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "23rd April",
+      "30th November",
+      "1st April",
+      "17th March"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "St Patrick's Day, patron saint of Northern Ireland, is celebrated on 17 March.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q260",
+    "question": "How are the members of the Northern Ireland Assembly elected?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "By a system of proportional representation",
+      "Using a system of ranked voting",
+      "Using the first-past-the-post system",
+      "Using a runoff system"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The 90 MLAs of the Northern Ireland Assembly are elected using a form of proportional representation.",
+    "category": "Government & Law",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q261",
+    "question": "Who was the first British Prime Minister?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Winston Churchill",
+      "Earl of Wilmington",
+      "Henry Pelham",
+      "Sir Robert Walpole"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Sir Robert Walpole was the first man to be called Prime Minister (1721–1742).",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q262",
+    "question": "Which of the following actresses has NOT won an Oscar?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Tilda Swinton",
+      "Emily Watson",
+      "Dame Judi Dench",
+      "Kate Winslet"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "British Oscar winners include Colin Firth, Sir Anthony Hopkins, Dame Judi Dench, Kate Winslet and Tilda Swinton. Emily Watson has not won an Oscar.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q263",
+    "question": "During the Enlightenment, Adam Smith developed ideas about:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Physics",
+      "Economics",
+      "Science",
+      "Engineering"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "During the Scottish Enlightenment, Adam Smith developed ideas about economics which are still referred to today.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q264",
+    "question": "Proceedings in Parliament are broadcast on television and published in official reports known as:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Canvassing",
+      "Hansard",
+      "Cabinets",
+      "Domesday Book"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Proceedings in Parliament are published in official reports called Hansard.",
+    "category": "Government & Law",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q265",
+    "question": "Which of the following is a rugby competition?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Scottish Grand National",
+      "The Wimbledon Championships",
+      "The Ashes",
+      "The Six Nations Championship"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Six Nations Championship is the most famous rugby union competition, played between England, Ireland, Scotland, Wales, France and Italy.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q266",
+    "question": "Who appoints life peers in the House of Lords?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Speaker",
+      "The Archbishop of Canterbury",
+      "The Prime Minister",
+      "The monarch"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Life peers are appointed by the monarch on the advice of the Prime Minister.",
+    "category": "Government & Law",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q267",
+    "question": "Who mapped the coast of Australia?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "James Cook",
+      "Admiral Nelson",
+      "Isaac Newton",
+      "Sake Dean Mahomet"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Captain James Cook mapped the coast of Australia, where British colonies were later established.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q268",
+    "question": "What was the first war to be extensively covered by the media?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Boer War",
+      "The First World War",
+      "The Second World War",
+      "The Crimean War"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Crimean War (1853–56) was the first war to be extensively covered by the media through news stories and photographs.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q269",
+    "question": "Which of the following monuments is located in Wiltshire?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Hadrian's Wall",
+      "St Paul's Cathedral",
+      "Nelson's Column",
+      "Stonehenge"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Stonehenge stands in the English county of Wiltshire.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q270",
+    "question": "Who was the first Archbishop of Canterbury?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "St Patrick",
+      "St Augustine",
+      "St Andrew",
+      "St Columba"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "St Augustine led missionaries from Rome to spread Christianity in the south and became the first Archbishop of Canterbury.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q271",
+    "question": "How old do you have to be to go into betting shops or gambling clubs?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "18",
+      "20",
+      "16",
+      "21"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "You must be at least 18 years old to go into betting shops or gambling clubs in the UK.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q272",
+    "question": "The system of government in the UK is a parliamentary democracy.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. The UK is a parliamentary democracy.",
+    "category": "Government & Law",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q273",
+    "question": "What is the traditional food of Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Haggis",
+      "Pancakes",
+      "Paella",
+      "Ulster fry"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Ulster fry is a traditional food of Northern Ireland.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q274",
+    "question": "Who was elected as British Prime Minister in 1945?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Clement Attlee",
+      "Winston Churchill",
+      "Harold Wilson",
+      "Harold Macmillan"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "In 1945, the British people elected a Labour government led by Clement Attlee, who created the NHS and the welfare state.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q275",
+    "question": "How many times has the UK hosted the Olympic Games?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "5",
+      "3",
+      "4",
+      "8"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The UK has hosted the Olympic Games three times: 1908, 1948 and 2012.",
+    "category": "Modern Society",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q276",
+    "question": "Why were canals built during the Industrial Revolution?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "To link the factories to towns and cities and to the ports",
+      "To make space for the large fleet of British ships",
+      "To increase the number of water mills in the UK",
+      "To increase the amount of water in towns and cities"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Canals were built to link factories to towns, cities and ports, particularly in the Midlands and northern England.",
+    "category": "UK History",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q277",
+    "question": "Are civil servants appointed by the government as political appointees?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No. Civil servants are chosen on merit and are politically neutral — they are not political appointees.",
+    "category": "Government & Law",
+    "source": "Exam 14"
+  },
+  {
+    "id": "q278",
+    "question": "In 1776, which British colonies declared their independence demanding 'no taxation without representation'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "North African",
+      "Asian",
+      "North American",
+      "South African"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "In 1776, 13 North American colonies declared their independence from Britain.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q279",
+    "question": "When was England ruled as a republic (the Commonwealth) and not by a monarch?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "When Elizabeth I died without any successor",
+      "When Charles I was executed",
+      "When the Magna Carta restricted the king's power",
+      "When King Harold died after the Battle of Hastings"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "After Charles I was executed in 1649, England declared itself a republic called the Commonwealth.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q280",
+    "question": "Which film franchise produced in the UK is one of the highest-grossing film franchises of all time?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Harry Potter",
+      "Spider-Man",
+      "The Lord of the Rings",
+      "Indiana Jones"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The two highest-grossing film franchises produced in the UK are Harry Potter and James Bond.",
+    "category": "Modern Society",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q281",
+    "question": "When did the first farmers arrive in Britain?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "10,000 years ago",
+      "6,000 years ago",
+      "15,000 years ago",
+      "2,000 years ago"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The first farmers arrived in Britain about 6,000 years ago.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q282",
+    "question": "When exactly did the First World War end?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "At 12.00 pm on 11th November 1914",
+      "At 12.00 pm on 11th November 1918",
+      "At 11.00 am on 11th November 1914",
+      "At 11.00 am on 11th November 1918"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The First World War ended at 11.00 am on 11 November 1918.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q283",
+    "question": "Can court orders be obtained to protect a person from being forced into a marriage?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Yes. Court orders can be obtained to protect a person from being forced into a marriage or to protect someone already in a forced marriage.",
+    "category": "Government & Law",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q284",
+    "question": "What medal did Mary Peters win in the 1972 Olympics?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "She did not win any medals",
+      "Silver",
+      "Gold",
+      "Bronze"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Mary Peters (from Northern Ireland) won an Olympic gold medal in the pentathlon in 1972.",
+    "category": "Modern Society",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q285",
+    "question": "In England, Wales and Northern Ireland, Youth Court cases are normally heard by (choose TWO answers):",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Up to 3 specially trained magistrates",
+      "A District Judge",
+      "A sheriff",
+      "Up to 5 specially trained magistrates"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Youth Court cases (for ages 10 to 17) are normally heard by up to three specially trained magistrates or a District Judge.",
+    "category": "Government & Law",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q286",
+    "question": "What was invented by Alan Turing in the 1930s?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The jet engine",
+      "The television",
+      "The Turing machine",
+      "The ballpoint pen"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "British mathematician Alan Turing invented the Turing machine in the 1930s, which was influential in the development of computer science.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q287",
+    "question": "Who led a team of scientists to 'split the atom' for the first time?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Alexander Fleming",
+      "Alan Turing",
+      "Ernest Rutherford",
+      "Sir Peter Mansfield"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Scientists led by Ernest Rutherford at Manchester and Cambridge Universities were the first to 'split the atom'.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q288",
+    "question": "What song is sung by people in the UK and other countries when celebrating the New Year?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Auld Lang Syne",
+      "The British Anthem",
+      "Jingle Bells",
+      "White Christmas"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Auld Lang Syne (by Scottish poet Robert Burns) is sung at New Year / Hogmanay.",
+    "category": "Modern Society",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q289",
+    "question": "Who fought in the English Civil War of 1642?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The House of York and the House of Lancaster",
+      "The Anglo-Saxons and the Vikings",
+      "The Cavaliers and the Roundheads",
+      "The House of Fraser and the House of Stuart"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The English Civil War (1642) was fought between supporters of the king (Cavaliers) and supporters of Parliament (Roundheads).",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q290",
+    "question": "Which TWO of these forts were part of Hadrian's Wall?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Vindolanda",
+      "Maiden Castle",
+      "Housesteads",
+      "Grimsby"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "explanation": "Parts of Hadrian's Wall include the Roman forts of Housesteads and Vindolanda.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q291",
+    "question": "What was the religion of the Puritans?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Hindu",
+      "Catholic",
+      "Sikh",
+      "Protestant"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Puritans were a group of Protestants who advocated strict and simple religious doctrine and worship.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q292",
+    "question": "What was the name of the Irish nationalist group in the 19th century who favoured complete independence from the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Fenians",
+      "Quakers",
+      "Highlanders",
+      "Suffragettes"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "In the 19th century, Irish nationalists such as the Fenians favoured complete independence from the UK.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q293",
+    "question": "Which TWO British pop music groups were famous during the Swinging Sixties?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The Rolling Stones",
+      "The Beatles",
+      "ABBA",
+      "Radiohead"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "The Beatles and The Rolling Stones were two of the most famous British pop groups of the 1960s.",
+    "category": "UK History",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q294",
+    "question": "What is the minimum age required to drive a car or motorcycle in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "16 years old",
+      "17 years old",
+      "18 years old",
+      "21 years old"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must be at least 17 years old to drive a car or motorcycle in the UK (16 for a moped).",
+    "category": "Government & Law",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q295",
+    "question": "The members of the House of Lords, known as peers, are elected by the people.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Members of the House of Lords (peers) are not elected by the people.",
+    "category": "Government & Law",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q296",
+    "question": "What genre of film was Wallace and Gromit, created by Nick Park?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A soap opera",
+      "A silent movie",
+      "An animated film",
+      "An action film"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Nick Park won four Oscars for his animated films, including three featuring Wallace and Gromit.",
+    "category": "Modern Society",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q297",
+    "question": "Anyone who is violent towards their partner — whether they are a man or a woman, married or living together — can be prosecuted.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Domestic violence is a serious criminal offence in the UK regardless of gender or marital status.",
+    "category": "Government & Law",
+    "source": "Exam 15"
+  },
+  {
+    "id": "q298",
+    "question": "When was the United Nations set up?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "After the First World War",
+      "After the Second World War",
+      "Before the First World War",
+      "Before the Second World War"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The United Nations (UN) was set up after the Second World War to prevent war and promote international peace and security.",
+    "category": "Government & Law",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q299",
+    "question": "Where is the Giant's Causeway located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Scotland",
+      "England",
+      "Wales",
+      "Northern Ireland"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Giant's Causeway is a land formation of volcanic lava columns on the north-east coast of Northern Ireland.",
+    "category": "Modern Society",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q300",
+    "question": "Which tribe came to Britain from northern Europe after the Romans left in AD 410?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Gepids",
+      "The Jutes",
+      "The Frisians",
+      "The Burgundians"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "After the Romans left in AD 410, Britain was invaded by tribes from northern Europe: the Jutes, the Angles and the Saxons.",
+    "category": "UK History",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q301",
+    "question": "Who was invited back from exile in the Netherlands in 1660 to become King?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "William II",
+      "Charles II",
+      "Edward II",
+      "George II"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In May 1660, Parliament invited Charles II to return from exile in the Netherlands (the Restoration).",
+    "category": "UK History",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q302",
+    "question": "Who can apply for the National Citizen Service programme?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "14- and 15-year-olds",
+      "15- and 16-year-olds",
+      "16- and 17-year-olds",
+      "17- and 18-year-olds"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The National Citizen Service programme is for 16- and 17-year-olds.",
+    "category": "Government & Law",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q303",
+    "question": "What percentage of the UK population has a parent or grandparent born outside the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Around 5%",
+      "Around 10%",
+      "Around 15%",
+      "Around 20%"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Nearly 10% of the UK population has a parent or grandparent born outside the UK.",
+    "category": "Modern Society",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q304",
+    "question": "How old do you have to be to ride a moped in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "15 years old",
+      "16 years old",
+      "17 years old",
+      "18 years old"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In the UK, you need to be at least 16 years old to ride a moped.",
+    "category": "Government & Law",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q305",
+    "question": "Who was the Labour Prime Minister who introduced a Scottish Parliament and a Welsh Assembly?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "James Callaghan",
+      "Clement Attlee",
+      "Gordon Brown",
+      "Tony Blair"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Tony Blair's Labour government (elected in 1997) introduced a Scottish Parliament and a Welsh Assembly.",
+    "category": "UK History",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q306",
+    "question": "What is the maximum amount you can claim through the small claims procedure in Scotland and Northern Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "£3,000",
+      "£5,000",
+      "£8,000",
+      "£10,000"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The small claims procedure is used for claims of less than £10,000 in England and Wales, and £5,000 in Scotland and Northern Ireland.",
+    "category": "Government & Law",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q307",
+    "question": "Who became Prime Minister after Margaret Thatcher and played an important part in the Northern Ireland peace process?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "James Callaghan",
+      "John Major",
+      "Tony Blair",
+      "Harold Wilson"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "John Major succeeded Margaret Thatcher as Prime Minister and helped initiate the Northern Ireland peace process.",
+    "category": "UK History",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q308",
+    "question": "Which Paralympic athlete won gold medals for swimming at the 2008, 2012 and 2016 Paralympic Games?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sophie Christiansen",
+      "Ellie Simmonds",
+      "Baroness Tanni Grey-Thompson",
+      "David Weir"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Ellie Simmonds won Paralympic gold medals for swimming in 2008, 2012 and 2016.",
+    "category": "Modern Society",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q309",
+    "question": "Which UK country is associated with the rose?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Wales",
+      "Northern Ireland",
+      "Scotland",
+      "England"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "England is associated with the rose (Scotland: thistle, Wales: daffodil, Northern Ireland: shamrock).",
+    "category": "Modern Society",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q310",
+    "question": "Isambard Kingdom Brunel was responsible for:",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The construction of the Great Western Railway",
+      "The invention of the television",
+      "The construction of the Tower of London",
+      "The discovery of insulin"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Engineer Isambard Kingdom Brunel built tunnels, bridges, ships and the Great Western Railway.",
+    "category": "UK History",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q311",
+    "question": "What is the Commonwealth?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "An organisation responsible for the protection and promotion of human rights in its member countries",
+      "A group of European and North American countries that have agreed to help each other if attacked",
+      "An association of countries that support each other and work together towards shared goals in democracy and development",
+      "An international organisation that aims to prevent war and promote international peace and security"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Commonwealth is an association of countries that support each other and work together towards shared goals in democracy and development.",
+    "category": "Government & Law",
+    "source": "Exam 16"
+  },
+  {
+    "id": "q312",
+    "question": "Which of the following is NOT a constitutional institution in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Parliament",
+      "The cabinet",
+      "The armed forces",
+      "The police"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "Constitutional institutions include the monarchy, Parliament, the Prime Minister, the cabinet, the judiciary, the police, the civil service and local government — NOT the armed forces.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q313",
+    "question": "What food shortage caused the 19th-century famine in Ireland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Corn",
+      "Potato",
+      "Wheat",
+      "Oats"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In the mid-19th century the potato crop failed, causing the Great Famine in Ireland.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q314",
+    "question": "The Leader of the Opposition appoints senior opposition MPs to challenge the government and put forward alternative policies. What are they called?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Shadow Cabinet",
+      "Lobby groups",
+      "Civil servants",
+      "Support peers"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Senior opposition MPs appointed by the Leader of the Opposition form the Shadow Cabinet.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q315",
+    "question": "Which of the following are TWO responsibilities of MPs?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Protect life and property",
+      "Represent everyone in their constituency",
+      "Help to create new laws",
+      "Scrutinise and comment on what the monarch is doing"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "explanation": "MPs represent everyone in their constituency, help to create new laws, scrutinise what the government is doing, and debate important national issues.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q316",
+    "question": "Who was the longest-serving Prime Minister in the 20th century?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "John Major",
+      "Sir Alec Douglas-Home",
+      "Robert Walpole",
+      "Margaret Thatcher"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Margaret Thatcher was the longest-serving Prime Minister of the 20th century (1979–1990).",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q317",
+    "question": "What name is given to territories like the Channel Islands and Isle of Man, which are linked to the UK but not part of it?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Crown Dependencies",
+      "Offshore Territories",
+      "Crown Independencies",
+      "British Colonies"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The Channel Islands and the Isle of Man have their own governments and are called 'Crown dependencies'.",
+    "category": "What is the UK?",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q318",
+    "question": "What area did David Hume contribute to during the Enlightenment?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Architecture",
+      "Poetry",
+      "Cinema",
+      "Philosophy"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "David Hume was a famous Scottish philosopher who developed ideas about human nature during the 18th-century Enlightenment.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q319",
+    "question": "What are TWO responsibilities of the monarch?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "To appoint the members of the cabinet",
+      "To advise, warn and encourage the Prime Minister",
+      "To debate important national issues",
+      "To appoint the government"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "explanation": "The monarch appoints the government chosen in a democratic election and meets regularly with the Prime Minister to advise, warn and encourage.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q320",
+    "question": "What country was in conflict with the UK for trading and overseas settlement reasons during the 18th century?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Andorra",
+      "Germany",
+      "France",
+      "Luxembourg"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "During the 18th century, overseas trade and settlements frequently brought Britain into conflict with France.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q321",
+    "question": "The Speaker of the House of Commons is an MP who represents a constituency and deals with constituents.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. The Speaker is neutral in debates, but is still an elected MP representing a constituency.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q322",
+    "question": "Where is Skara Brae, the best-preserved prehistoric village in northern Europe, located?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Scotland",
+      "Wales",
+      "England",
+      "Northern Ireland"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Skara Brae is located on Orkney, off the north coast of Scotland.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q323",
+    "question": "Where was William the Conqueror from?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Italy",
+      "Portugal",
+      "France",
+      "Ireland"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "William the Conqueror was the Duke of Normandy (now northern France).",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q324",
+    "question": "What were the settlers from the Netherlands who went to war with the British in South Africa called?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Blacksmiths",
+      "Boers",
+      "Conquistadors",
+      "Beefeaters"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The settlers from the Netherlands in South Africa were called the Boers.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q325",
+    "question": "Who was defeated by William of Orange at the Battle of the Boyne in 1690?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "James I",
+      "James II",
+      "Richard I",
+      "Richard II"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "William of Orange defeated James II at the Battle of the Boyne in Ireland in 1690.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q326",
+    "question": "What did the Factories Act of 1847 introduce?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "It limited the number of hours that everybody could work to 10 hours per day",
+      "It increased the number of hours that women and children could work to 12 hours per day",
+      "It increased the number of hours that men could work to 12 hours per day",
+      "It limited the number of hours that women and children could work to 10 hours per day"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "The Factories Act of 1847 limited the number of hours that women and children could work to 10 hours per day.",
+    "category": "UK History",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q327",
+    "question": "In which of the following matters can the Scottish Parliament legislate?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Education",
+      "Immigration",
+      "Security",
+      "Defence"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "The Scottish Parliament can legislate on civil and criminal law, health, education, planning and additional tax-raising powers.",
+    "category": "Government & Law",
+    "source": "Exam 17"
+  },
+  {
+    "id": "q328",
+    "question": "What does the UK offer to its residents or citizens (choose FIVE answers)?",
+    "type": "multiple",
+    "requiredSelections": 5,
+    "options": [
+      "Freedom of belief and religion",
+      "Freedom of speech",
+      "Free university tuition fees",
+      "Freedom from unfair discrimination",
+      "A right to a fair trial",
+      "A right to join in the election of a government"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "explanation": "The UK offers freedom of belief and religion, freedom of speech, freedom from unfair discrimination, a right to a fair trial, and a right to join in the election of a government.",
+    "category": "Values & Principles",
+    "source": "Official Handbook (Ch. 1)"
+  },
+  {
+    "id": "q329",
+    "question": "When did Britain become permanently separated from the European continent by the Channel?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "10,000 years ago",
+      "50,000 years ago",
+      "15,000 years ago",
+      "18,000 years ago"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Britain only became permanently separated from the continent by the Channel about 10,000 years ago.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q330",
+    "question": "The Commonwealth has no power over its members and it cannot suspend their membership.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "False. Although the Commonwealth has no power over its members, it CAN suspend membership.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q331",
+    "question": "Which flag has a diagonal red cross on a white ground?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The cross of St George (England)",
+      "The cross of St Patrick (Ireland)",
+      "The cross of St David (Wales)",
+      "The cross of St Andrew (Scotland)"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The cross of St Patrick (Ireland) is a diagonal red cross on a white ground. St George is a red cross on white; St Andrew is a diagonal white cross on blue.",
+    "category": "What is the UK?",
+    "source": "Official Handbook (Ch. 2)"
+  },
+  {
+    "id": "q332",
+    "question": "Which British sportsman won gold medals in rowing in five consecutive Olympic Games?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Chris Hoy",
+      "Christopher Dean",
+      "Sir Bradley Wiggins",
+      "Sir Steve Redgrave"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "Sir Steve Redgrave won gold medals in rowing at five consecutive Olympic Games.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q333",
+    "question": "How many members does the Scottish Parliament have?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "60",
+      "90",
+      "120",
+      "129"
+    ],
+    "correctIndices": [
+      3
+    ],
+    "explanation": "There are 129 Members of the Scottish Parliament (MSPs), elected by a form of proportional representation.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q334",
+    "question": "What does the term 'coalition' refer to in UK politics?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "A new election held between the top two parties",
+      "The candidate with the most votes winning the seat",
+      "If no political party wins a majority, two parties may join and govern together",
+      "A fresh election when an MP dies or resigns"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "If no single party wins a majority of constituencies in a general election, two parties may join together to form a coalition government.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q335",
+    "question": "The public can listen to debates in the Palace of Westminster from public galleries in both the House of Commons and the House of Lords.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Members of the public can listen to debates from the public galleries in both Houses.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q336",
+    "question": "When did the UK formally leave the European Union?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "31 January 2019",
+      "30 January 2020",
+      "31 January 2020",
+      "30 January 2019"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The UK formally left the European Union on 31 January 2020.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q337",
+    "question": "What is the minimum age in the UK to drink wine or beer with a meal in a restaurant when accompanied by someone over 18?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "14 years old",
+      "15 years old",
+      "16 years old",
+      "17 years old"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "People aged 16 or over can drink wine or beer with a meal in a hotel or restaurant (including pub eating areas) if accompanied by someone over 18.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q338",
+    "question": "Civil servants cannot stand for public office.",
+    "type": "true_false",
+    "requiredSelections": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "True. Members of the armed forces, civil servants and people found guilty of certain criminal offences cannot stand for public office.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q339",
+    "question": "Who discovered penicillin in 1928?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Sir Alexander Fleming",
+      "Sir Robert Edwards",
+      "Sir Peter Mansfield",
+      "Edward Jenner"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Scottish scientist Sir Alexander Fleming discovered penicillin in 1928, winning the Nobel Prize in Medicine in 1945.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q340",
+    "question": "Who was the Scottish engineer whose work on steam power helped drive the Industrial Revolution?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Richard Arkwright",
+      "James Watt",
+      "George Stephenson",
+      "Isambard Kingdom Brunel"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "James Watt's work on steam power helped drive the Industrial Revolution.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q341",
+    "question": "Which TWO of the following are famous works by Charles Dickens?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Oliver Twist",
+      "Pride and Prejudice",
+      "Great Expectations",
+      "Wuthering Heights"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "explanation": "Charles Dickens wrote Oliver Twist and Great Expectations (Pride and Prejudice is by Jane Austen; Wuthering Heights is by Emily Brontë).",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q342",
+    "question": "What is the official name of the country commonly called the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The United Kingdom of Great Britain",
+      "The United Kingdom of Great Britain and Ireland",
+      "The United Kingdom of Great Britain and Northern Ireland",
+      "Great Britain and the Commonwealth"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The official name of the country is the United Kingdom of Great Britain and Northern Ireland.",
+    "category": "What is the UK?",
+    "source": "Official Handbook (Ch. 2)"
+  },
+  {
+    "id": "q343",
+    "question": "When did the Act of Union create the Kingdom of Great Britain by uniting England and Scotland?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "1603",
+      "1707",
+      "1801",
+      "1689"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The Act of Union in 1707 united England and Scotland into the Kingdom of Great Britain.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q344",
+    "question": "Which UK-born scientist developed the smallpox vaccine?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Edward Jenner",
+      "Alexander Fleming",
+      "Howard Florey",
+      "John Snow"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Edward Jenner developed the smallpox vaccine in the late 18th century.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q345",
+    "question": "When is Bonfire Night (Guy Fawkes Night) celebrated in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "31st October",
+      "5th November",
+      "11th November",
+      "1st April"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Bonfire Night is celebrated on 5 November to mark the failed Gunpowder Plot of 1605.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q346",
+    "question": "When is Remembrance Day observed in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "5th November",
+      "11th November",
+      "25th December",
+      "1st May"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Remembrance Day is on 11 November each year, commemorating those who died fighting for the UK and its allies.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q347",
+    "question": "Which TWO of the following are British Nobel Prize winners for science or medicine?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Sir Alexander Fleming",
+      "Sir Peter Mansfield",
+      "Sir Frank Whittle",
+      "John Logie Baird"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Sir Alexander Fleming (penicillin) and Sir Peter Mansfield (MRI scanner) both won the Nobel Prize.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q348",
+    "question": "What is the name of the UK's National Anthem?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Land of Hope and Glory",
+      "Rule, Britannia!",
+      "God Save the King",
+      "Jerusalem"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The UK National Anthem is 'God Save the King' (or 'God Save the Queen' when there is a female monarch).",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q349",
+    "question": "Is the UK a permanent member of the United Nations Security Council?",
+    "type": "yes_no",
+    "requiredSelections": 1,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Yes. The UK is one of five permanent members of the UN Security Council (along with the USA, France, China and Russia).",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q350",
+    "question": "Who founded the National Health Service (NHS) in 1948?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Aneurin (Nye) Bevan",
+      "Winston Churchill",
+      "William Beveridge",
+      "Rab Butler"
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Aneurin (Nye) Bevan, Minister for Health in Clement Attlee's Labour government, led the establishment of the NHS in 1948.",
+    "category": "UK History",
+    "source": "Official Handbook (Ch. 3)"
+  },
+  {
+    "id": "q351",
+    "question": "Which TWO of the following are true about the European Convention on Human Rights?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "The UK was one of the first countries to sign it in 1950",
+      "It is part of the European Union",
+      "Some of its principles were incorporated into UK law by the Human Rights Act 1998",
+      "Only EU member states can sign it"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "explanation": "The UK was one of the first countries to sign the European Convention on Human Rights (drawn up by the Council of Europe, separate from the EU), and it was incorporated into UK law via the Human Rights Act 1998.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q352",
+    "question": "What is the role of the Chancellor of the Exchequer?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Responsible for crime, policing and immigration",
+      "Responsible for managing relationships with foreign countries",
+      "Responsible for the economy",
+      "Responsible for chairing debates in the House of Commons"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Chancellor of the Exchequer is responsible for the UK economy.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q353",
+    "question": "What is the highest court in the UK?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Crown Court",
+      "The High Court",
+      "The Supreme Court",
+      "The Court of Appeal"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The Supreme Court is the highest court of appeal in the UK.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q354",
+    "question": "Which TWO of the following are famous British gardens?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "Kew Gardens",
+      "Bodnant Garden",
+      "Stonehenge",
+      "The Cenotaph"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "explanation": "Kew Gardens (London) and Bodnant Garden (Wales) are among the famous British gardens mentioned in the official handbook.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q355",
+    "question": "What is the name of the annual Welsh cultural festival featuring music, dance, art and performances in Welsh?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "The Fringe",
+      "The Proms",
+      "The National Eisteddfod",
+      "Glastonbury"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "The National Eisteddfod of Wales is an annual cultural festival with music, dance, art and performances largely in Welsh.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  },
+  {
+    "id": "q356",
+    "question": "In the UK, what is the legal requirement for driving a car on public roads (choose TWO answers)?",
+    "type": "multiple",
+    "requiredSelections": 2,
+    "options": [
+      "You must have valid motor insurance",
+      "Your car must be painted a bright colour",
+      "You must pay vehicle tax (and have an MOT if the car is over 3 years old)",
+      "You must be a British citizen"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "explanation": "Drivers must hold a valid licence, have valid motor insurance, pay vehicle tax, and have an MOT certificate if the car is over three years old.",
+    "category": "Government & Law",
+    "source": "Official Handbook (Ch. 5)"
+  },
+  {
+    "id": "q357",
+    "question": "Who wrote 'Pride and Prejudice'?",
+    "type": "single",
+    "requiredSelections": 1,
+    "options": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Mary Shelley",
+      "Agatha Christie"
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Jane Austen wrote Pride and Prejudice and Sense and Sensibility.",
+    "category": "Modern Society",
+    "source": "Official Handbook (Ch. 4)"
+  }
+]
