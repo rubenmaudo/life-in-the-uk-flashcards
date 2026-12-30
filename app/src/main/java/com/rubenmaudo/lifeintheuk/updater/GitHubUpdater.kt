@@ -2,6 +2,9 @@ package com.rubenmaudo.lifeintheuk.updater
 
 import android.content.Context
 import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
 import androidx.core.content.FileProvider
 import com.rubenmaudo.lifeintheuk.BuildConfig
 import com.rubenmaudo.lifeintheuk.model.ReleaseUpdate
@@ -58,8 +61,21 @@ object GitHubUpdater {
         }
     }
 
-    suspend fun downloadAndInstallApk(context: Context, downloadUrl: String): Boolean =
+    suspend fun downloadAndInstallApk(context: Context, downloadUrl: String): String =
         withContext(Dispatchers.IO) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+                !context.packageManager.canRequestPackageInstalls()
+            ) {
+                withContext(Dispatchers.Main) {
+                    val settingsIntent = Intent(
+                        Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                        Uri.parse("package:${context.packageName}")
+                    ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    context.startActivity(settingsIntent)
+                }
+                return@withContext "Please enable 'Install unknown apps' for Life in the UK, then tap Install again."
+            }
+
             val updatesDir = File(context.cacheDir, "updates").apply { mkdirs() }
             val apkFile = File(updatesDir, "life-in-the-uk-update.apk")
 
@@ -70,14 +86,14 @@ object GitHubUpdater {
                 setRequestProperty("User-Agent", "LifeInTheUK-Android/${BuildConfig.VERSION_NAME}")
             }
             try {
-                if (conn.responseCode !in 200..299) return@withContext false
+                if (conn.responseCode !in 200..299) return@withContext "Download failed (HTTP ${conn.responseCode})."
                 conn.inputStream.use { input ->
                     apkFile.outputStream().use { output ->
                         input.copyTo(output)
                     }
                 }
             } catch (_: Exception) {
-                return@withContext false
+                return@withContext "Download failed. Check your connection and try again."
             } finally {
                 conn.disconnect()
             }
@@ -95,7 +111,7 @@ object GitHubUpdater {
                 }
                 context.startActivity(intent)
             }
-            true
+            "Opening Android installer..."
         }
 
     private fun isNewerVersion(remote: String, current: String): Boolean {

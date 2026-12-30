@@ -355,11 +355,11 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
         val update = _uiState.value.availableUpdate ?: return
         viewModelScope.launch {
             _uiState.update { it.copy(isDownloadingUpdate = true, updateStatusMessage = "Downloading APK...") }
-            val ok = GitHubUpdater.downloadAndInstallApk(getApplication(), update.downloadUrl)
+            val msg = GitHubUpdater.downloadAndInstallApk(getApplication(), update.downloadUrl)
             _uiState.update {
                 it.copy(
                     isDownloadingUpdate = false,
-                    updateStatusMessage = if (ok) "Opening Android installer..." else "Download failed. Try again."
+                    updateStatusMessage = msg
                 )
             }
         }
