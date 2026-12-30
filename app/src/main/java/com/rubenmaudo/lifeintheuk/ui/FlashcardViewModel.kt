@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.rubenmaudo.lifeintheuk.data.FlashcardRepository
 import com.rubenmaudo.lifeintheuk.model.BankStatusFilter
 import com.rubenmaudo.lifeintheuk.model.CardProgress
+import com.rubenmaudo.lifeintheuk.model.MockExamState
 import com.rubenmaudo.lifeintheuk.model.Question
 import com.rubenmaudo.lifeintheuk.model.QuestionType
 import com.rubenmaudo.lifeintheuk.model.ReleaseUpdate
@@ -13,6 +14,8 @@ import com.rubenmaudo.lifeintheuk.model.ShuffledOption
 import com.rubenmaudo.lifeintheuk.model.StudyMode
 import com.rubenmaudo.lifeintheuk.model.ThemeMode
 import com.rubenmaudo.lifeintheuk.updater.GitHubUpdater
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -42,7 +45,8 @@ data class FlashcardUiState(
     val availableUpdate: ReleaseUpdate? = null,
     val updateStatusMessage: String? = null,
     val isCheckingUpdate: Boolean = false,
-    val isDownloadingUpdate: Boolean = false
+    val isDownloadingUpdate: Boolean = false,
+    val mockExam: MockExamState = MockExamState()
 ) {
     val totalCount: Int get() = allQuestions.size
     val masteredCount: Int
@@ -66,6 +70,7 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
 
     private val repo = FlashcardRepository(application)
     private val recentIds = ArrayDeque<String>()
+    private var examTimerJob: Job? = null
 
     private val _uiState = MutableStateFlow(FlashcardUiState())
     val uiState: StateFlow<FlashcardUiState> = _uiState.asStateFlow()
@@ -358,5 +363,141 @@ class FlashcardViewModel(application: Application) : AndroidViewModel(applicatio
                 )
             }
         }
+    }
+
+    // ==================== MOCK EXAM MODE (24 random questions, 45 min) ====================
+
+    fun startMockExam() {
+        examTimerJob?.cancel()
+        val pool = _uiState.value.allQuestions
+        if (pool.isEmpty()) return
+
+        val count = minOf(MockExamState.EXAM_QUESTION_COUNT, pool.size)
+        val picked = pool.shuffled().take(count)
+        val optionsMap = picked.associate { q ->
+            val indexed = q.options.mapIndexed { idx, text -> ShuffledOption(text, idx) }
+            val opts = if (q.type == QuestionType.TRUE_FALSE || q.type == QuestionType.YES_NO) {
+                indexed
+            } else {
+                indexed.shuffled()
+            }
+            q.id to opts
+        }
+
+        _uiState.update {
+            it.copy(
+                mockExam = MockExamState(
+                    isRunning = true,
+                    isFinished = false,
+                    questions = picked,
+                    shuffledOptionsMap = optionsMap,
+                    selectedAnswers = emptyMap(),
+                    currentIndex = 0,
+                    remainingSeconds = MockExamState.EXAM_DURATION_SECONDS,
+                    elapsedSeconds = 0
+                )
+            )
+        }
+
+        examTimerJob = viewModelScope.launch {
+            while (true) {
+                delay(1000L)
+                val current = _uiState.value.mockExam
+                if (!current.isRunning || current.isFinished) break
+                val nextRemaining = (current.remainingSeconds - 1).coerceAtLeast(0)
+                val nextElapsed = current.elapsedSeconds + 1
+                _uiState.update {
+                    it.copy(
+                        mockExam = it.mockExam.copy(
+                            remainingSeconds = nextRemaining,
+                            elapsedSeconds = nextElapsed
+                        )
+                    )
+                }
+                if (nextRemaining == 0) {
+                    finishMockExam()
+                    break
+                }
+            }
+        }
+    }
+
+    fun onExamOptionTapped(shuffledIndex: Int) {
+        val exam = _uiState.value.mockExam
+        if (!exam.isRunning || exam.isFinished) return
+        val q = exam.questions.getOrNull(exam.currentIndex) ?: return
+
+        val currentSel = exam.selectedAnswers[q.id] ?: emptySet()
+        val nextSel = if (q.type == QuestionType.MULTIPLE) {
+            val m = currentSel.toMutableSet()
+            if (shuffledIndex in m) {
+                m.remove(shuffledIndex)
+            } else if (m.size < q.requiredSelections) {
+                m.add(shuffledIndex)
+            }
+            m
+        } else {
+            setOf(shuffledIndex)
+        }
+
+        val updatedAnswers = exam.selectedAnswers.toMutableMap().apply { put(q.id, nextSel) }
+        _uiState.update { it.copy(mockExam = it.mockExam.copy(selectedAnswers = updatedAnswers)) }
+    }
+
+    fun examGoTo(index: Int) {
+        val exam = _uiState.value.mockExam
+        if (index in exam.questions.indices) {
+            _uiState.update { it.copy(mockExam = it.mockExam.copy(currentIndex = index)) }
+        }
+    }
+
+    fun examNext() {
+        val exam = _uiState.value.mockExam
+        if (exam.currentIndex < exam.questions.lastIndex) {
+            examGoTo(exam.currentIndex + 1)
+        }
+    }
+
+    fun examPrev() {
+        val exam = _uiState.value.mockExam
+        if (exam.currentIndex > 0) {
+            examGoTo(exam.currentIndex - 1)
+        }
+    }
+
+    fun finishMockExam() {
+        examTimerJob?.cancel()
+        val state = _uiState.value
+        val exam = state.mockExam
+        if (!exam.isRunning || exam.isFinished) return
+
+        // Mark missed exam questions as missedOnce so they surface in Study mode
+        val updatedMap = state.progressMap.toMutableMap()
+        exam.questions.forEach { q ->
+            if (!exam.isQuestionCorrect(q)) {
+                val old = updatedMap[q.id] ?: CardProgress()
+                updatedMap[q.id] = old.copy(missedOnce = true)
+            }
+        }
+        repo.saveProgress(updatedMap)
+        val newDailyStreak = repo.recordStudyActivityToday()
+
+        _uiState.update {
+            it.copy(
+                progressMap = updatedMap,
+                dailyStreak = newDailyStreak,
+                mockExam = it.mockExam.copy(isRunning = false, isFinished = true)
+            )
+        }
+    }
+
+    fun resetMockExam() {
+        examTimerJob?.cancel()
+        _uiState.update { it.copy(mockExam = MockExamState()) }
+    }
+
+    override fun onCleared() {
+        super.onCleared()
+        examTimerJob?.cancel()
     }
 }

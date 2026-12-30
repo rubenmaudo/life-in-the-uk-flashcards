@@ -72,3 +72,42 @@ data class ReleaseUpdate(
     val downloadUrl: String,
     val releaseNotes: String
 )
+
+enum class AppTab(val label: String) {
+    STUDY("Study"),
+    EXAM("Exam"),
+    BANK("Bank")
+}
+
+data class MockExamState(
+    val isRunning: Boolean = false,
+    val isFinished: Boolean = false,
+    val questions: List<Question> = emptyList(),
+    val shuffledOptionsMap: Map<String, List<ShuffledOption>> = emptyMap(),
+    val selectedAnswers: Map<String, Set<Int>> = emptyMap(), // questionId -> set of shuffled indices
+    val currentIndex: Int = 0,
+    val remainingSeconds: Int = 45 * 60,
+    val elapsedSeconds: Int = 0
+) {
+    companion object {
+        const val EXAM_QUESTION_COUNT = 24
+        const val EXAM_PASS_MARK = 18
+        const val EXAM_DURATION_SECONDS = 45 * 60
+    }
+
+    fun isQuestionCorrect(q: Question): Boolean {
+        val chosenShuffled = selectedAnswers[q.id] ?: return false
+        val opts = shuffledOptionsMap[q.id] ?: return false
+        if (chosenShuffled.size != q.requiredSelections) return false
+        val chosenOriginal = chosenShuffled.mapNotNull { opts.getOrNull(it)?.originalIndex }.toSet()
+        return chosenOriginal == q.correctIndices
+    }
+
+    val score: Int get() = questions.count { isQuestionCorrect(it) }
+    val passed: Boolean get() = score >= EXAM_PASS_MARK
+    val answeredCount: Int
+        get() = questions.count { q ->
+            (selectedAnswers[q.id]?.size ?: 0) == q.requiredSelections
+        }
+}
+

@@ -15,14 +15,19 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -34,9 +39,11 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.LocalFireDepartment
+import androidx.compose.material.icons.filled.Quiz
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.SystemUpdate
+import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.outlined.StarBorder
 import androidx.compose.material3.AlertDialog
@@ -46,8 +53,6 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
@@ -57,7 +62,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -71,8 +75,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.rubenmaudo.lifeintheuk.BuildConfig
+import com.rubenmaudo.lifeintheuk.model.AppTab
 import com.rubenmaudo.lifeintheuk.model.BankStatusFilter
 import com.rubenmaudo.lifeintheuk.model.CardProgress
+import com.rubenmaudo.lifeintheuk.model.MockExamState
 import com.rubenmaudo.lifeintheuk.model.Question
 import com.rubenmaudo.lifeintheuk.model.QuestionType
 import com.rubenmaudo.lifeintheuk.model.StudyMode
@@ -92,43 +98,28 @@ fun FlashcardAppScreen(viewModel: FlashcardViewModel) {
     val state by viewModel.uiState.collectAsState()
     val colors = LocalAppColors.current
 
-    var selectedTab by remember { mutableIntStateOf(0) } // 0 = Study, 1 = Card Bank
+    var selectedTab by remember { mutableStateOf(AppTab.STUDY) }
     var showSettingsDialog by remember { mutableStateOf(false) }
 
     Scaffold(
         containerColor = colors.pageBackground,
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
         topBar = {
             AppTopBar(
                 state = state,
+                selectedTab = selectedTab,
+                onSelectTab = { selectedTab = it },
                 onToggleTheme = { viewModel.cycleDarkLight(colors.isDark) },
                 onSetTarget = { viewModel.setMasteryTarget(it) },
                 onOpenSettings = { showSettingsDialog = true }
             )
-        },
-        bottomBar = {
-            NavigationBar(
-                containerColor = colors.cardSurface,
-                tonalElevation = 0.dp
-            ) {
-                NavigationBarItem(
-                    selected = selectedTab == 0,
-                    onClick = { selectedTab = 0 },
-                    icon = { Icon(Icons.Filled.LocalFireDepartment, contentDescription = "Study") },
-                    label = { Text("Study") }
-                )
-                NavigationBarItem(
-                    selected = selectedTab == 1,
-                    onClick = { selectedTab = 1 },
-                    icon = { Icon(Icons.Filled.Search, contentDescription = "Card Bank") },
-                    label = { Text("Card Bank (${state.totalCount})") }
-                )
-            }
         }
     ) { innerPadding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
+                .navigationBarsPadding()
         ) {
             // Update available banner
             if (state.availableUpdate != null) {
@@ -162,14 +153,17 @@ fun FlashcardAppScreen(viewModel: FlashcardViewModel) {
                 }
             }
 
-            if (selectedTab == 0) {
-                StudyScreen(
+            when (selectedTab) {
+                AppTab.STUDY -> StudyScreen(
                     state = state,
                     viewModel = viewModel,
-                    onOpenBank = { selectedTab = 1 }
+                    onOpenBank = { selectedTab = AppTab.BANK }
                 )
-            } else {
-                CardBankScreen(
+                AppTab.EXAM -> ExamScreen(
+                    state = state,
+                    viewModel = viewModel
+                )
+                AppTab.BANK -> CardBankScreen(
                     state = state,
                     viewModel = viewModel
                 )
@@ -194,6 +188,8 @@ fun FlashcardAppScreen(viewModel: FlashcardViewModel) {
 @Composable
 private fun AppTopBar(
     state: FlashcardUiState,
+    selectedTab: AppTab,
+    onSelectTab: (AppTab) -> Unit,
     onToggleTheme: () -> Unit,
     onSetTarget: (Int) -> Unit,
     onOpenSettings: () -> Unit
@@ -201,81 +197,144 @@ private fun AppTopBar(
     val colors = LocalAppColors.current
     Surface(
         color = colors.cardSurface,
-        shadowElevation = if (colors.isDark) 0.dp else 1.dp
+        shadowElevation = if (colors.isDark) 0.dp else 2.dp
     ) {
-        Row(
+        Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 14.dp, vertical = 10.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
+                .statusBarsPadding()
+                .padding(horizontal = 14.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = "Life in the UK",
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 18.sp,
-                    color = colors.textPrimary,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
-                Text(
-                    text = "${state.masteredCount}/${state.totalCount} mastered · ${state.favoriteCount} ★",
-                    fontSize = 12.sp,
-                    color = colors.textSecondary
-                )
-            }
-
+            // Top Row: Title + Compact Controls
             Row(
+                modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(4.dp)
+                horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                // 2x / 3x streak target pill
-                Surface(
-                    shape = RoundedCornerShape(20.dp),
-                    color = colors.pageBackground,
-                    border = BorderStroke(1.dp, colors.cardBorder)
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = "Life in the UK",
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 18.sp,
+                        color = colors.textPrimary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = "${state.masteredCount}/${state.totalCount} mastered · ${state.favoriteCount} ★",
+                        fontSize = 12.sp,
+                        color = colors.textSecondary
+                    )
+                }
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
                 ) {
-                    Row(modifier = Modifier.padding(2.dp)) {
-                        listOf(2, 3).forEach { target ->
-                            val selected = state.masteryTarget == target
-                            Box(
-                                modifier = Modifier
-                                    .clip(RoundedCornerShape(16.dp))
-                                    .background(if (selected) colors.primaryAccent else Color.Transparent)
-                                    .clickable { onSetTarget(target) }
-                                    .padding(horizontal = 8.dp, vertical = 4.dp)
-                            ) {
-                                Text(
-                                    text = "${target}x",
-                                    fontSize = 12.sp,
-                                    fontWeight = FontWeight.Bold,
-                                    color = if (selected) colors.onPrimaryAccent else colors.textSecondary
-                                )
+                    // 2x / 3x streak target pill
+                    Surface(
+                        shape = RoundedCornerShape(20.dp),
+                        color = colors.pageBackground,
+                        border = BorderStroke(1.dp, colors.cardBorder)
+                    ) {
+                        Row(modifier = Modifier.padding(2.dp)) {
+                            listOf(2, 3).forEach { target ->
+                                val selected = state.masteryTarget == target
+                                Box(
+                                    modifier = Modifier
+                                        .clip(RoundedCornerShape(16.dp))
+                                        .background(if (selected) colors.primaryAccent else Color.Transparent)
+                                        .clickable { onSetTarget(target) }
+                                        .padding(horizontal = 8.dp, vertical = 4.dp)
+                                ) {
+                                    Text(
+                                        text = "${target}x",
+                                        fontSize = 12.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        color = if (selected) colors.onPrimaryAccent else colors.textSecondary
+                                    )
+                                }
                             }
                         }
                     }
-                }
 
-                IconButton(onClick = onToggleTheme) {
-                    Icon(
-                        imageVector = if (colors.isDark) Icons.Filled.LightMode else Icons.Filled.DarkMode,
-                        contentDescription = "Toggle Light/Dark theme",
-                        tint = colors.textPrimary
-                    )
-                }
+                    IconButton(
+                        onClick = onToggleTheme,
+                        modifier = Modifier.size(38.dp)
+                    ) {
+                        Icon(
+                            imageVector = if (colors.isDark) Icons.Filled.LightMode else Icons.Filled.DarkMode,
+                            contentDescription = "Toggle Light/Dark theme",
+                            tint = colors.textPrimary,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
 
-                IconButton(onClick = onOpenSettings) {
-                    Icon(
-                        imageVector = Icons.Filled.Tune,
-                        contentDescription = "Settings & Updates",
-                        tint = colors.textPrimary
-                    )
+                    IconButton(
+                        onClick = onOpenSettings,
+                        modifier = Modifier.size(38.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Tune,
+                            contentDescription = "Settings & Updates",
+                            tint = colors.textPrimary,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+                }
+            }
+
+            // Compact Segmented Navigation Pill (replaces bulky bottom NavigationBar)
+            Surface(
+                shape = RoundedCornerShape(12.dp),
+                color = colors.pageBackground,
+                border = BorderStroke(1.dp, colors.cardBorder),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(3.dp),
+                    horizontalArrangement = Arrangement.spacedBy(3.dp)
+                ) {
+                    AppTab.entries.forEach { tab ->
+                        val isSelected = selectedTab == tab
+                        val label = when (tab) {
+                            AppTab.STUDY -> "Study"
+                            AppTab.EXAM -> if (state.mockExam.isRunning) {
+                                "Exam (${formatTime(state.mockExam.remainingSeconds)})"
+                            } else {
+                                "Mock Exam"
+                            }
+                            AppTab.BANK -> "Bank (${state.totalCount})"
+                        }
+                        Box(
+                            modifier = Modifier
+                                .weight(1f)
+                                .clip(RoundedCornerShape(9.dp))
+                                .background(if (isSelected) colors.primaryAccent else Color.Transparent)
+                                .clickable { onSelectTab(tab) }
+                                .padding(vertical = 7.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = label,
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = if (isSelected) colors.onPrimaryAccent else colors.textSecondary,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    }
                 }
             }
         }
     }
 }
+
+// ==================== STUDY SCREEN ====================
 
 @Composable
 private fun StudyScreen(
@@ -292,8 +351,8 @@ private fun StudyScreen(
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        // Gamified Progress Header (Option 2 + Night Focus)
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        // Gamified Progress Header
+        Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -302,27 +361,26 @@ private fun StudyScreen(
                 Text(
                     text = "${state.masteredPercent}% Mastered",
                     fontWeight = FontWeight.ExtraBold,
-                    fontSize = 17.sp,
+                    fontSize = 16.sp,
                     color = colors.textPrimary
                 )
 
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    // Daily streak pill
                     Surface(
                         shape = RoundedCornerShape(20.dp),
                         color = colors.favoriteContainer,
                         border = BorderStroke(1.dp, colors.favorite.copy(alpha = 0.35f))
                     ) {
                         Row(
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp),
                             verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                            horizontalArrangement = Arrangement.spacedBy(3.dp)
                         ) {
                             Icon(
                                 Icons.Filled.LocalFireDepartment,
                                 contentDescription = null,
                                 tint = colors.favorite,
-                                modifier = Modifier.size(15.dp)
+                                modifier = Modifier.size(14.dp)
                             )
                             Text(
                                 text = "${state.dailyStreak}d streak",
@@ -333,7 +391,6 @@ private fun StudyScreen(
                         }
                     }
 
-                    // Active counter pill
                     Surface(
                         shape = RoundedCornerShape(20.dp),
                         color = colors.cardSurface,
@@ -344,7 +401,7 @@ private fun StudyScreen(
                             fontSize = 12.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = colors.textSecondary,
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp)
                         )
                     }
                 }
@@ -354,7 +411,7 @@ private fun StudyScreen(
                 progress = { state.masteredPercent / 100f },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(9.dp)
+                    .height(8.dp)
                     .clip(RoundedCornerShape(99.dp)),
                 color = colors.success,
                 trackColor = colors.progressTrack
@@ -440,8 +497,577 @@ private fun StudyScreen(
                 )
             }
         }
+
+        Spacer(modifier = Modifier.height(8.dp))
     }
 }
+
+// ==================== MOCK EXAM SCREEN (24 RANDOM QUESTIONS, 45 MIN) ====================
+
+@Composable
+private fun ExamScreen(
+    state: FlashcardUiState,
+    viewModel: FlashcardViewModel
+) {
+    val exam = state.mockExam
+    when {
+        !exam.isRunning && !exam.isFinished -> ExamIntroScreen(
+            totalBankSize = state.totalCount,
+            onStartExam = { viewModel.startMockExam() }
+        )
+        exam.isRunning -> ExamActiveScreen(
+            exam = exam,
+            viewModel = viewModel
+        )
+        else -> ExamResultsScreen(
+            exam = exam,
+            progressMap = state.progressMap,
+            onRetakeExam = { viewModel.startMockExam() },
+            onToggleFavorite = { viewModel.toggleFavorite(it) }
+        )
+    }
+}
+
+@Composable
+private fun ExamIntroScreen(
+    totalBankSize: Int,
+    onStartExam: () -> Unit
+) {
+    val colors = LocalAppColors.current
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        Surface(
+            shape = RoundedCornerShape(22.dp),
+            color = colors.cardSurface,
+            border = BorderStroke(1.dp, colors.cardBorder),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(22.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(56.dp)
+                        .clip(CircleShape)
+                        .background(colors.primaryAccent.copy(alpha = 0.14f)),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        Icons.Filled.Quiz,
+                        contentDescription = null,
+                        tint = colors.primaryAccent,
+                        modifier = Modifier.size(30.dp)
+                    )
+                }
+
+                Text(
+                    text = "Official Format Mock Exam",
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = colors.textPrimary,
+                    textAlign = TextAlign.Center
+                )
+
+                Text(
+                    text = "Simulates the real Life in the UK Citizenship Test by drawing 24 random questions from your $totalBankSize-question bank.",
+                    fontSize = 13.sp,
+                    color = colors.textSecondary,
+                    textAlign = TextAlign.Center,
+                    lineHeight = 19.sp
+                )
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ExamStatBox("24", "Random Qs", Modifier.weight(1f))
+                    ExamStatBox("45 min", "Time Limit", Modifier.weight(1f))
+                    ExamStatBox("18 / 24", "Pass (75%)", Modifier.weight(1f))
+                }
+
+                Button(
+                    onClick = onStartExam,
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = colors.primaryAccent,
+                        contentColor = colors.onPrimaryAccent
+                    ),
+                    contentPadding = PaddingValues(vertical = 14.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = "Start Mock Exam",
+                        fontSize = 15.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ExamStatBox(value: String, label: String, modifier: Modifier = Modifier) {
+    val colors = LocalAppColors.current
+    Surface(
+        shape = RoundedCornerShape(14.dp),
+        color = colors.pageBackground,
+        border = BorderStroke(1.dp, colors.cardBorder),
+        modifier = modifier
+    ) {
+        Column(
+            modifier = Modifier.padding(vertical = 10.dp, horizontal = 6.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Text(value, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, color = colors.textPrimary)
+            Text(label, fontSize = 11.sp, color = colors.textSecondary)
+        }
+    }
+}
+
+@Composable
+private fun ExamActiveScreen(
+    exam: MockExamState,
+    viewModel: FlashcardViewModel
+) {
+    val colors = LocalAppColors.current
+    val q = exam.questions.getOrNull(exam.currentIndex) ?: return
+    val opts = exam.shuffledOptionsMap[q.id].orEmpty()
+    val selected = exam.selectedAnswers[q.id].orEmpty()
+    var showFinishConfirm by remember { mutableStateOf(false) }
+
+    val isMulti = q.type == QuestionType.MULTIPLE
+    val isBinary = q.type == QuestionType.TRUE_FALSE || q.type == QuestionType.YES_NO
+    val typeLabel = when (q.type) {
+        QuestionType.SINGLE -> "Single Choice"
+        QuestionType.MULTIPLE -> "Select ${q.requiredSelections} Answers"
+        QuestionType.TRUE_FALSE -> "True / False"
+        QuestionType.YES_NO -> "Yes / No"
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 16.dp, vertical = 10.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        // Timer & Progress bar
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = "Question ${exam.currentIndex + 1} of ${exam.questions.size}",
+                fontSize = 15.sp,
+                fontWeight = FontWeight.Bold,
+                color = colors.textPrimary
+            )
+
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Text(
+                    text = "${exam.answeredCount}/${exam.questions.size} done",
+                    fontSize = 12.sp,
+                    color = colors.textSecondary
+                )
+                val lowTime = exam.remainingSeconds < 5 * 60
+                Surface(
+                    shape = RoundedCornerShape(16.dp),
+                    color = if (lowTime) colors.errorContainer else colors.cardSurface,
+                    border = BorderStroke(1.dp, if (lowTime) colors.error else colors.cardBorder)
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Icon(
+                            Icons.Filled.Timer,
+                            contentDescription = null,
+                            tint = if (lowTime) colors.error else colors.primaryAccent,
+                            modifier = Modifier.size(14.dp)
+                        )
+                        Text(
+                            text = formatTime(exam.remainingSeconds),
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = if (lowTime) colors.error else colors.textPrimary
+                        )
+                    }
+                }
+            }
+        }
+
+        // Question number jump strip (1..24)
+        LazyRow(
+            horizontalArrangement = Arrangement.spacedBy(5.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            itemsIndexed(exam.questions) { idx, item ->
+                val isCurrent = idx == exam.currentIndex
+                val isAnswered = (exam.selectedAnswers[item.id]?.size ?: 0) == item.requiredSelections
+                val bg = when {
+                    isCurrent -> colors.primaryAccent
+                    isAnswered -> colors.success.copy(alpha = 0.22f)
+                    else -> colors.cardSurface
+                }
+                val fg = when {
+                    isCurrent -> colors.onPrimaryAccent
+                    isAnswered -> colors.success
+                    else -> colors.textSecondary
+                }
+                Box(
+                    modifier = Modifier
+                        .size(30.dp)
+                        .clip(CircleShape)
+                        .background(bg)
+                        .border(
+                            1.dp,
+                            if (isCurrent) colors.primaryAccent else if (isAnswered) colors.success else colors.cardBorder,
+                            CircleShape
+                        )
+                        .clickable { viewModel.examGoTo(idx) },
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = "${idx + 1}",
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = fg
+                    )
+                }
+            }
+        }
+
+        // Exam Question Card
+        Surface(
+            shape = RoundedCornerShape(22.dp),
+            color = colors.cardSurface,
+            border = BorderStroke(1.dp, colors.cardBorder),
+            shadowElevation = if (colors.isDark) 0.dp else 3.dp,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(18.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ) {
+                Surface(
+                    shape = RoundedCornerShape(20.dp),
+                    color = colors.primaryAccent.copy(alpha = if (colors.isDark) 0.18f else 0.12f),
+                    border = BorderStroke(1.dp, colors.primaryAccent.copy(alpha = 0.35f))
+                ) {
+                    Text(
+                        text = "${q.category} · $typeLabel",
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = colors.primaryAccent,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                    )
+                }
+
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(
+                        text = q.question,
+                        fontSize = 19.sp,
+                        fontWeight = FontWeight.Bold,
+                        lineHeight = 26.sp,
+                        color = colors.textPrimary
+                    )
+                    if (isMulti) {
+                        Text(
+                            text = "Selected ${selected.size} of ${q.requiredSelections}",
+                            fontSize = 12.sp,
+                            color = colors.textSecondary
+                        )
+                    }
+                }
+
+                if (isBinary) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        opts.forEachIndexed { idx, opt ->
+                            TactileOptionTile(
+                                text = opt.text,
+                                badgeLetter = null,
+                                isSelected = idx in selected,
+                                isCorrectOption = false,
+                                hasSubmitted = false,
+                                centered = true,
+                                modifier = Modifier.weight(1f),
+                                onClick = { viewModel.onExamOptionTapped(idx) }
+                            )
+                        }
+                    }
+                } else {
+                    val letters = listOf("A", "B", "C", "D", "E", "F")
+                    Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                        opts.forEachIndexed { idx, opt ->
+                            TactileOptionTile(
+                                text = opt.text,
+                                badgeLetter = letters.getOrElse(idx) { "${idx + 1}" },
+                                isSelected = idx in selected,
+                                isCorrectOption = false,
+                                hasSubmitted = false,
+                                centered = false,
+                                modifier = Modifier.fillMaxWidth(),
+                                onClick = { viewModel.onExamOptionTapped(idx) }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        // Prev / Finish / Next row
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            OutlinedButton(
+                onClick = { viewModel.examPrev() },
+                enabled = exam.currentIndex > 0,
+                shape = RoundedCornerShape(14.dp)
+            ) {
+                Text("← Prev")
+            }
+
+            if (exam.currentIndex < exam.questions.lastIndex) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TextButton(onClick = { showFinishConfirm = true }) {
+                        Text("Finish", color = colors.textSecondary, fontWeight = FontWeight.SemiBold)
+                    }
+                    Button(
+                        onClick = { viewModel.examNext() },
+                        shape = RoundedCornerShape(14.dp),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = colors.primaryAccent,
+                            contentColor = colors.onPrimaryAccent
+                        )
+                    ) {
+                        Text("Next →", fontWeight = FontWeight.Bold)
+                    }
+                }
+            } else {
+                Button(
+                    onClick = { showFinishConfirm = true },
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = colors.success,
+                        contentColor = Color.White
+                    )
+                ) {
+                    Text("Submit Exam", fontWeight = FontWeight.Bold)
+                }
+            }
+        }
+
+        Spacer(modifier = Modifier.height(8.dp))
+    }
+
+    if (showFinishConfirm) {
+        val unanswered = exam.questions.size - exam.answeredCount
+        AlertDialog(
+            onDismissRequest = { showFinishConfirm = false },
+            title = { Text("Finish Mock Exam?", fontWeight = FontWeight.Bold) },
+            text = {
+                Text(
+                    if (unanswered > 0) {
+                        "You still have $unanswered unanswered question${if (unanswered == 1) "" else "s"}. Submit anyway?"
+                    } else {
+                        "You've answered all ${exam.questions.size} questions. Ready to see your score?"
+                    }
+                )
+            },
+            confirmButton = {
+                Button(onClick = {
+                    showFinishConfirm = false
+                    viewModel.finishMockExam()
+                }) {
+                    Text("Submit Exam")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showFinishConfirm = false }) {
+                    Text("Keep Reviewing")
+                }
+            }
+        )
+    }
+}
+
+@Composable
+private fun ExamResultsScreen(
+    exam: MockExamState,
+    progressMap: Map<String, CardProgress>,
+    onRetakeExam: () -> Unit,
+    onToggleFavorite: (String) -> Unit
+) {
+    val colors = LocalAppColors.current
+    val score = exam.score
+    val total = exam.questions.size
+    val pct = if (total == 0) 0 else ((score * 100f) / total).toInt()
+    val passed = exam.passed
+    val accent = if (passed) colors.success else colors.error
+    val container = if (passed) colors.successContainer else colors.errorContainer
+
+    LazyColumn(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(horizontal = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        contentPadding = PaddingValues(vertical = 12.dp)
+    ) {
+        item {
+            Surface(
+                shape = RoundedCornerShape(22.dp),
+                color = container,
+                border = BorderStroke(1.5.dp, accent.copy(alpha = 0.5f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(20.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = if (passed) "PASSED ✓" else "NOT PASSED ✕",
+                        fontSize = 22.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = accent
+                    )
+                    Text(
+                        text = "$score / $total ($pct%)",
+                        fontSize = 28.sp,
+                        fontWeight = FontWeight.Black,
+                        color = colors.textPrimary
+                    )
+                    Text(
+                        text = "Pass mark: 18/24 (75%) · Time: ${formatTime(exam.elapsedSeconds)}",
+                        fontSize = 12.sp,
+                        color = colors.textSecondary
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Button(
+                        onClick = onRetakeExam,
+                        shape = RoundedCornerShape(14.dp),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = colors.primaryAccent,
+                            contentColor = colors.onPrimaryAccent
+                        ),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Text("Start New Random Exam (24 Qs)", fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        }
+
+        item {
+            Text(
+                text = "Review All $total Answers",
+                fontSize = 15.sp,
+                fontWeight = FontWeight.Bold,
+                color = colors.textPrimary,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+        }
+
+        itemsIndexed(exam.questions) { idx, q ->
+            val correct = exam.isQuestionCorrect(q)
+            val opts = exam.shuffledOptionsMap[q.id].orEmpty()
+            val chosenShuffled = exam.selectedAnswers[q.id].orEmpty()
+            val chosenText = if (chosenShuffled.isEmpty()) {
+                "Not answered"
+            } else {
+                chosenShuffled.sorted().mapNotNull { opts.getOrNull(it)?.text }.joinToString(" • ")
+            }
+            val correctText = q.correctIndices.sorted().joinToString(" • ") { q.options[it] }
+            val p = progressMap[q.id] ?: CardProgress()
+            val rowAccent = if (correct) colors.success else colors.error
+
+            Surface(
+                shape = RoundedCornerShape(14.dp),
+                color = colors.cardSurface,
+                border = BorderStroke(1.dp, rowAccent.copy(alpha = 0.45f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(12.dp),
+                    verticalArrangement = Arrangement.spacedBy(5.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "Q${idx + 1} · ${if (correct) "✓ Correct" else "✕ Incorrect"}",
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = rowAccent
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = if (p.favorite) colors.favoriteContainer else Color.Transparent,
+                            border = BorderStroke(1.dp, if (p.favorite) colors.favorite else colors.cardBorder),
+                            modifier = Modifier.clickable { onToggleFavorite(q.id) }
+                        ) {
+                            Text(
+                                text = if (p.favorite) "★ Favorited" else "☆ Favorite",
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = if (p.favorite) colors.favorite else colors.textSecondary,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
+                    }
+
+                    Text(
+                        text = q.question,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = colors.textPrimary
+                    )
+                    if (!correct) {
+                        Text(
+                            text = "Your answer: $chosenText",
+                            fontSize = 12.sp,
+                            color = colors.error
+                        )
+                    }
+                    Text(
+                        text = "Correct: $correctText",
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Medium,
+                        color = colors.success
+                    )
+                    Text(
+                        text = q.explanation,
+                        fontSize = 12.sp,
+                        lineHeight = 17.sp,
+                        color = colors.textSecondary
+                    )
+                }
+            }
+        }
+    }
+}
+
+// ==================== SHARED FLASHCARD COMPONENTS ====================
 
 @Composable
 private fun FlashcardContent(
@@ -466,7 +1092,6 @@ private fun FlashcardContent(
     }
 
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        // Main Flashcard Container
         Surface(
             shape = RoundedCornerShape(22.dp),
             color = colors.cardSurface,
@@ -478,7 +1103,6 @@ private fun FlashcardContent(
                 modifier = Modifier.padding(18.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                // Card header: Category + Type pill & Streak Dots
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -498,7 +1122,6 @@ private fun FlashcardContent(
                         )
                     }
 
-                    // Streak Dots (2 or 3)
                     Row(
                         horizontalArrangement = Arrangement.spacedBy(5.dp),
                         verticalAlignment = Alignment.CenterVertically
@@ -525,7 +1148,6 @@ private fun FlashcardContent(
                     }
                 }
 
-                // Question text
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
                         text = card.question,
@@ -558,7 +1180,6 @@ private fun FlashcardContent(
                     }
                 }
 
-                // Options Area
                 if (isBinary) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -595,7 +1216,6 @@ private fun FlashcardContent(
                     }
                 }
 
-                // Explanation Banner after submit
                 if (state.hasSubmitted) {
                     val ok = state.lastAnswerCorrect == true
                     val bannerBg = if (ok) colors.successContainer else colors.errorContainer
@@ -646,13 +1266,12 @@ private fun FlashcardContent(
             }
         }
 
-        // Bottom Action Bar (Favorite, Memorized, Check/Next)
+        // Bottom Action Bar
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            // Favorite button (Amber pill)
             Surface(
                 shape = RoundedCornerShape(14.dp),
                 color = if (progress.favorite) colors.favorite else colors.cardSurface,
@@ -681,7 +1300,6 @@ private fun FlashcardContent(
                 }
             }
 
-            // Memorized button
             val isRetired = progress.mastered && !progress.favorite
             Surface(
                 shape = RoundedCornerShape(14.dp),
@@ -703,7 +1321,7 @@ private fun FlashcardContent(
                         modifier = Modifier.size(17.dp)
                     )
                     Text(
-                        text = if (isRetired) "Memorized" else "Memorized",
+                        text = "Memorized",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.SemiBold,
                         color = if (isRetired) colors.success else colors.textPrimary
@@ -713,7 +1331,6 @@ private fun FlashcardContent(
 
             Spacer(modifier = Modifier.weight(1f))
 
-            // Primary CTA: Check Answer (multi-select) or Next Card
             if (!state.hasSubmitted && isMulti) {
                 Button(
                     onClick = onCheckAnswer,
@@ -796,7 +1413,6 @@ private fun TactileOptionTile(
         else -> colors.textSecondary
     }
 
-    // Subtle tactile bottom depth border (Gamified Study signature)
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(15.dp))
@@ -895,7 +1511,7 @@ private fun EmptyDeckCard(
             Text(
                 text = when (mode) {
                     StudyMode.FAVORITES -> "Tap ★ Favorite on any card to keep it repeating indefinitely."
-                    else -> "You've mastered all cards in this filter. Switch to All Cards or manage cards in the Card Bank."
+                    else -> "You've mastered all cards in this filter. Switch to All Cards or manage cards in the Bank tab."
                 },
                 fontSize = 13.sp,
                 color = colors.textSecondary,
@@ -918,6 +1534,8 @@ private fun EmptyDeckCard(
         }
     }
 }
+
+// ==================== CARD BANK SCREEN ====================
 
 @Composable
 private fun CardBankScreen(
@@ -960,7 +1578,7 @@ private fun CardBankScreen(
         OutlinedTextField(
             value = state.bankSearch,
             onValueChange = { viewModel.setBankSearch(it) },
-            placeholder = { Text("Search 357 questions or answers...", fontSize = 13.sp) },
+            placeholder = { Text("Search ${state.totalCount} questions or answers...", fontSize = 13.sp) },
             leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null, modifier = Modifier.size(18.dp)) },
             singleLine = true,
             shape = RoundedCornerShape(14.dp),
@@ -1176,4 +1794,10 @@ private fun SettingsAndUpdateDialog(
             }
         }
     )
+}
+
+private fun formatTime(totalSeconds: Int): String {
+    val mins = totalSeconds / 60
+    val secs = totalSeconds % 60
+    return "%02d:%02d".format(mins, secs)
 }
